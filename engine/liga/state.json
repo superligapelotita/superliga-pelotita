@@ -1,0 +1,1943 @@
+{
+ "fixture": [
+  [
+   [
+    "estudiantes",
+    "independiente"
+   ],
+   [
+    "talleres",
+    "racing"
+   ],
+   [
+    "boca",
+    "union"
+   ],
+   [
+    "platense",
+    "river"
+   ],
+   [
+    "banfield",
+    "defensa"
+   ],
+   [
+    "gimnasia",
+    "sanlorenzo"
+   ],
+   [
+    "belgrano",
+    "argentinos"
+   ],
+   [
+    "central",
+    "huracan"
+   ],
+   [
+    "tigre",
+    "lanus"
+   ],
+   [
+    "newells",
+    "velez"
+   ]
+  ],
+  [
+   [
+    "talleres",
+    "estudiantes"
+   ],
+   [
+    "independiente",
+    "union"
+   ],
+   [
+    "platense",
+    "racing"
+   ],
+   [
+    "boca",
+    "defensa"
+   ],
+   [
+    "gimnasia",
+    "river"
+   ],
+   [
+    "banfield",
+    "argentinos"
+   ],
+   [
+    "central",
+    "sanlorenzo"
+   ],
+   [
+    "belgrano",
+    "lanus"
+   ],
+   [
+    "newells",
+    "huracan"
+   ],
+   [
+    "tigre",
+    "velez"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "union"
+   ],
+   [
+    "platense",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "defensa"
+   ],
+   [
+    "gimnasia",
+    "racing"
+   ],
+   [
+    "boca",
+    "argentinos"
+   ],
+   [
+    "central",
+    "river"
+   ],
+   [
+    "banfield",
+    "lanus"
+   ],
+   [
+    "newells",
+    "sanlorenzo"
+   ],
+   [
+    "belgrano",
+    "velez"
+   ],
+   [
+    "tigre",
+    "huracan"
+   ]
+  ],
+  [
+   [
+    "platense",
+    "estudiantes"
+   ],
+   [
+    "union",
+    "defensa"
+   ],
+   [
+    "gimnasia",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "argentinos"
+   ],
+   [
+    "central",
+    "racing"
+   ],
+   [
+    "boca",
+    "lanus"
+   ],
+   [
+    "newells",
+    "river"
+   ],
+   [
+    "banfield",
+    "velez"
+   ],
+   [
+    "tigre",
+    "sanlorenzo"
+   ],
+   [
+    "belgrano",
+    "huracan"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "defensa"
+   ],
+   [
+    "gimnasia",
+    "platense"
+   ],
+   [
+    "union",
+    "argentinos"
+   ],
+   [
+    "central",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "lanus"
+   ],
+   [
+    "newells",
+    "racing"
+   ],
+   [
+    "boca",
+    "velez"
+   ],
+   [
+    "tigre",
+    "river"
+   ],
+   [
+    "banfield",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "sanlorenzo"
+   ]
+  ],
+  [
+   [
+    "gimnasia",
+    "estudiantes"
+   ],
+   [
+    "defensa",
+    "argentinos"
+   ],
+   [
+    "central",
+    "platense"
+   ],
+   [
+    "union",
+    "lanus"
+   ],
+   [
+    "newells",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "velez"
+   ],
+   [
+    "tigre",
+    "racing"
+   ],
+   [
+    "boca",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "river"
+   ],
+   [
+    "banfield",
+    "sanlorenzo"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "argentinos"
+   ],
+   [
+    "central",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "lanus"
+   ],
+   [
+    "newells",
+    "platense"
+   ],
+   [
+    "union",
+    "velez"
+   ],
+   [
+    "tigre",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "racing"
+   ],
+   [
+    "boca",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "river"
+   ]
+  ],
+  [
+   [
+    "central",
+    "estudiantes"
+   ],
+   [
+    "argentinos",
+    "lanus"
+   ],
+   [
+    "newells",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "velez"
+   ],
+   [
+    "tigre",
+    "platense"
+   ],
+   [
+    "union",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "racing"
+   ],
+   [
+    "boca",
+    "river"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "lanus"
+   ],
+   [
+    "newells",
+    "central"
+   ],
+   [
+    "argentinos",
+    "velez"
+   ],
+   [
+    "tigre",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "platense"
+   ],
+   [
+    "union",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "river"
+   ],
+   [
+    "boca",
+    "racing"
+   ]
+  ],
+  [
+   [
+    "newells",
+    "estudiantes"
+   ],
+   [
+    "lanus",
+    "velez"
+   ],
+   [
+    "tigre",
+    "central"
+   ],
+   [
+    "argentinos",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "platense"
+   ],
+   [
+    "union",
+    "river"
+   ],
+   [
+    "boca",
+    "talleres"
+   ],
+   [
+    "independiente",
+    "racing"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "velez"
+   ],
+   [
+    "tigre",
+    "newells"
+   ],
+   [
+    "lanus",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "central"
+   ],
+   [
+    "argentinos",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "river"
+   ],
+   [
+    "boca",
+    "platense"
+   ],
+   [
+    "union",
+    "racing"
+   ],
+   [
+    "independiente",
+    "talleres"
+   ]
+  ],
+  [
+   [
+    "tigre",
+    "estudiantes"
+   ],
+   [
+    "velez",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "newells"
+   ],
+   [
+    "lanus",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "central"
+   ],
+   [
+    "argentinos",
+    "river"
+   ],
+   [
+    "boca",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "racing"
+   ],
+   [
+    "independiente",
+    "platense"
+   ],
+   [
+    "union",
+    "talleres"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "huracan"
+   ],
+   [
+    "belgrano",
+    "tigre"
+   ],
+   [
+    "velez",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "newells"
+   ],
+   [
+    "lanus",
+    "river"
+   ],
+   [
+    "boca",
+    "central"
+   ],
+   [
+    "argentinos",
+    "racing"
+   ],
+   [
+    "independiente",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "talleres"
+   ],
+   [
+    "union",
+    "platense"
+   ]
+  ],
+  [
+   [
+    "belgrano",
+    "estudiantes"
+   ],
+   [
+    "huracan",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "tigre"
+   ],
+   [
+    "velez",
+    "river"
+   ],
+   [
+    "boca",
+    "newells"
+   ],
+   [
+    "lanus",
+    "racing"
+   ],
+   [
+    "independiente",
+    "central"
+   ],
+   [
+    "argentinos",
+    "talleres"
+   ],
+   [
+    "union",
+    "gimnasia"
+   ],
+   [
+    "defensa",
+    "platense"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "sanlorenzo"
+   ],
+   [
+    "banfield",
+    "belgrano"
+   ],
+   [
+    "huracan",
+    "river"
+   ],
+   [
+    "boca",
+    "tigre"
+   ],
+   [
+    "velez",
+    "racing"
+   ],
+   [
+    "independiente",
+    "newells"
+   ],
+   [
+    "lanus",
+    "talleres"
+   ],
+   [
+    "union",
+    "central"
+   ],
+   [
+    "argentinos",
+    "platense"
+   ],
+   [
+    "defensa",
+    "gimnasia"
+   ]
+  ],
+  [
+   [
+    "banfield",
+    "estudiantes"
+   ],
+   [
+    "sanlorenzo",
+    "river"
+   ],
+   [
+    "boca",
+    "belgrano"
+   ],
+   [
+    "huracan",
+    "racing"
+   ],
+   [
+    "independiente",
+    "tigre"
+   ],
+   [
+    "velez",
+    "talleres"
+   ],
+   [
+    "union",
+    "newells"
+   ],
+   [
+    "lanus",
+    "platense"
+   ],
+   [
+    "defensa",
+    "central"
+   ],
+   [
+    "argentinos",
+    "gimnasia"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "river"
+   ],
+   [
+    "boca",
+    "banfield"
+   ],
+   [
+    "sanlorenzo",
+    "racing"
+   ],
+   [
+    "independiente",
+    "belgrano"
+   ],
+   [
+    "huracan",
+    "talleres"
+   ],
+   [
+    "union",
+    "tigre"
+   ],
+   [
+    "velez",
+    "platense"
+   ],
+   [
+    "defensa",
+    "newells"
+   ],
+   [
+    "lanus",
+    "gimnasia"
+   ],
+   [
+    "argentinos",
+    "central"
+   ]
+  ],
+  [
+   [
+    "boca",
+    "estudiantes"
+   ],
+   [
+    "river",
+    "racing"
+   ],
+   [
+    "independiente",
+    "banfield"
+   ],
+   [
+    "sanlorenzo",
+    "talleres"
+   ],
+   [
+    "union",
+    "belgrano"
+   ],
+   [
+    "huracan",
+    "platense"
+   ],
+   [
+    "defensa",
+    "tigre"
+   ],
+   [
+    "velez",
+    "gimnasia"
+   ],
+   [
+    "argentinos",
+    "newells"
+   ],
+   [
+    "lanus",
+    "central"
+   ]
+  ],
+  [
+   [
+    "estudiantes",
+    "racing"
+   ],
+   [
+    "independiente",
+    "boca"
+   ],
+   [
+    "river",
+    "talleres"
+   ],
+   [
+    "union",
+    "banfield"
+   ],
+   [
+    "sanlorenzo",
+    "platense"
+   ],
+   [
+    "defensa",
+    "belgrano"
+   ],
+   [
+    "huracan",
+    "gimnasia"
+   ],
+   [
+    "argentinos",
+    "tigre"
+   ],
+   [
+    "velez",
+    "central"
+   ],
+   [
+    "lanus",
+    "newells"
+   ]
+  ]
+ ],
+ "results": [
+  {
+   "a": "estudiantes",
+   "b": "independiente",
+   "ga": 3,
+   "gb": 1,
+   "seed": 2026100,
+   "dur": 30.5,
+   "goals": [
+    {
+     "team": "independiente",
+     "s": "TEMPONE",
+     "n": "F. Tempone",
+     "a": "M. Machuca",
+     "min": 10
+    },
+    {
+     "team": "estudiantes",
+     "s": "FERN\u00c1NDEZ SOLER",
+     "n": "J. Fern\u00e1ndez Soler",
+     "a": "G. Benedetti",
+     "min": 50
+    },
+    {
+     "team": "estudiantes",
+     "s": "PALACIOS",
+     "n": "T. Palacios",
+     "a": "M. Rojo",
+     "min": 57
+    },
+    {
+     "team": "estudiantes",
+     "s": "GAICH",
+     "n": "A. Gaich",
+     "a": null,
+     "min": 70
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "talleres",
+   "b": "racing",
+   "ga": 2,
+   "gb": 2,
+   "seed": 2026101,
+   "dur": 30.5,
+   "goals": [
+    {
+     "team": "talleres",
+     "s": "D\u00c1VILA",
+     "n": "V. D\u00e1vila",
+     "a": "J. Palomino",
+     "min": 30
+    },
+    {
+     "team": "talleres",
+     "s": "RIBERA",
+     "n": "D. Ribera",
+     "a": "J. Gallard",
+     "min": 69
+    },
+    {
+     "team": "racing",
+     "s": "MART\u00cdNEZ",
+     "n": "M. Mart\u00ednez",
+     "a": null,
+     "min": 72
+    },
+    {
+     "team": "racing",
+     "s": "P\u00c9REZ",
+     "n": "E. P\u00e9rez",
+     "a": "D. Vergara",
+     "min": 87
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "boca",
+   "b": "union",
+   "ga": 2,
+   "gb": 1,
+   "seed": 2026102,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "boca",
+     "s": "PAYAL",
+     "n": "J. Payal",
+     "a": "G. Paoli",
+     "min": 19
+    },
+    {
+     "team": "boca",
+     "s": "PALACIOS",
+     "n": "C. Palacios",
+     "a": "J. Ru\u00edz",
+     "min": 41
+    },
+    {
+     "team": "union",
+     "s": "TARRAGONA",
+     "n": "C. Tarragona",
+     "a": null,
+     "min": 79
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "platense",
+   "b": "river",
+   "ga": 0,
+   "gb": 2,
+   "seed": 2026103,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "river",
+     "s": "CORREA",
+     "n": "\u00c1. Correa",
+     "a": "T. Goytia",
+     "min": 11
+    },
+    {
+     "team": "river",
+     "s": "BELTR\u00c1N",
+     "n": "L. Beltr\u00e1n",
+     "a": null,
+     "min": 64
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "banfield",
+   "b": "defensa",
+   "ga": 2,
+   "gb": 1,
+   "seed": 2026104,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "defensa",
+     "s": "PERROTA",
+     "n": "T. Perrota",
+     "a": "M. Rodr\u00edguez",
+     "min": 14
+    },
+    {
+     "team": "banfield",
+     "s": "MACHADO",
+     "n": "A. Machado",
+     "a": "S. L\u00f3pez Garcia",
+     "min": 30
+    },
+    {
+     "team": "banfield",
+     "s": "ABRAHAM",
+     "n": "L. Abraham",
+     "a": "F. Medina",
+     "min": 59
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "gimnasia",
+   "b": "sanlorenzo",
+   "ga": 1,
+   "gb": 5,
+   "seed": 2026105,
+   "dur": 33.6,
+   "goals": [
+    {
+     "team": "sanlorenzo",
+     "s": "ABREGO",
+     "n": "G. Abrego",
+     "a": "F. Far\u00edas",
+     "min": 33
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "AUZMENDI",
+     "n": "R. Auzmendi",
+     "a": "N. Barrios",
+     "min": 52
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "ARIAS",
+     "n": "O. Arias",
+     "a": "I. Zaballa",
+     "min": 57
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "SALINARDI",
+     "n": "B. Salinardi",
+     "a": "E. Salas",
+     "min": 69
+    },
+    {
+     "team": "gimnasia",
+     "s": "MAMMINI",
+     "n": "I. Mammini",
+     "a": "A. Max",
+     "min": 74
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "ALASSIA",
+     "n": "G. Alassia",
+     "a": "G. Abrego",
+     "min": 79
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "belgrano",
+   "b": "argentinos",
+   "ga": 1,
+   "gb": 1,
+   "seed": 2026106,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "argentinos",
+     "s": "PORCEL",
+     "n": "D. Porcel",
+     "a": null,
+     "min": 9
+    },
+    {
+     "team": "belgrano",
+     "s": "ZELARAY\u00c1N",
+     "n": "L. Zelaray\u00e1n",
+     "a": "J. Velazquez",
+     "min": 21
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "central",
+   "b": "huracan",
+   "ga": 2,
+   "gb": 4,
+   "seed": 2026107,
+   "dur": 33.6,
+   "goals": [
+    {
+     "team": "huracan",
+     "s": "WALLER",
+     "n": "F. Waller",
+     "a": null,
+     "min": 15
+    },
+    {
+     "team": "central",
+     "s": "SEGOVIA",
+     "n": "S. Segovia",
+     "a": "J. Fern\u00e1ndez",
+     "min": 20
+    },
+    {
+     "team": "huracan",
+     "s": "MORA",
+     "n": "L. Mora",
+     "a": "O. Cort\u00e9s",
+     "min": 34
+    },
+    {
+     "team": "central",
+     "s": "DI MAR\u00cdA",
+     "n": "\u00c1. Di Mar\u00eda",
+     "a": null,
+     "min": 47
+    },
+    {
+     "team": "huracan",
+     "s": "CAICEDO",
+     "n": "J. Caicedo",
+     "a": null,
+     "min": 71
+    },
+    {
+     "team": "huracan",
+     "s": "CAICEDO",
+     "n": "J. Caicedo",
+     "a": "O. Cort\u00e9s",
+     "min": 89
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "tigre",
+   "b": "lanus",
+   "ga": 1,
+   "gb": 5,
+   "seed": 2026108,
+   "dur": 33.6,
+   "goals": [
+    {
+     "team": "lanus",
+     "s": "VALOIS",
+     "n": "Y. Valois",
+     "a": "E. Salvio",
+     "min": 9
+    },
+    {
+     "team": "lanus",
+     "s": "MEDINA",
+     "n": "A. Medina",
+     "a": "J. Chavero",
+     "min": 24
+    },
+    {
+     "team": "lanus",
+     "s": "DUARTE",
+     "n": "A. Duarte",
+     "a": null,
+     "min": 30
+    },
+    {
+     "team": "tigre",
+     "s": "SERRAGO",
+     "n": "T. Serrago",
+     "a": null,
+     "min": 39
+    },
+    {
+     "team": "lanus",
+     "s": "L\u00d3PEZ",
+     "n": "T. L\u00f3pez",
+     "a": "D. Blanco",
+     "min": 52
+    },
+    {
+     "team": "lanus",
+     "s": "PE\u00d1A",
+     "n": "F. Pe\u00f1a",
+     "a": "M. Moreno",
+     "min": 87
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "newells",
+   "b": "velez",
+   "ga": 2,
+   "gb": 1,
+   "seed": 2026109,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "newells",
+     "s": "REGIARDO",
+     "n": "L. Regiardo",
+     "a": "M. Luciano",
+     "min": 76
+    },
+    {
+     "team": "newells",
+     "s": "SO\u00d1ORA",
+     "n": "A. So\u00f1ora",
+     "a": null,
+     "min": 82
+    },
+    {
+     "team": "velez",
+     "s": "PELLEGRINI",
+     "n": "M. Pellegrini",
+     "a": "M. Lanzini",
+     "min": 85
+    }
+   ],
+   "fecha": 1
+  },
+  {
+   "a": "talleres",
+   "b": "estudiantes",
+   "ga": 0,
+   "gb": 0,
+   "seed": 2026200,
+   "dur": 24.2,
+   "goals": [],
+   "fecha": 2
+  },
+  {
+   "a": "independiente",
+   "b": "union",
+   "ga": 1,
+   "gb": 1,
+   "seed": 2026201,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "independiente",
+     "s": "MEZA",
+     "n": "M. Meza",
+     "a": "M. Machuca",
+     "min": 9
+    },
+    {
+     "team": "union",
+     "s": "CUELLO",
+     "n": "B. Cuello",
+     "a": "M. Peresutti",
+     "min": 33
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "platense",
+   "b": "racing",
+   "ga": 1,
+   "gb": 2,
+   "seed": 2026202,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "racing",
+     "s": "D\u00cdAZ",
+     "n": "L. D\u00edaz",
+     "a": "I. Rodr\u00edguez",
+     "min": 4
+    },
+    {
+     "team": "platense",
+     "s": "THOMAZ",
+     "n": "P. Thomaz",
+     "a": null,
+     "min": 17
+    },
+    {
+     "team": "racing",
+     "s": "CAMPO DEUSA",
+     "n": "D. Campo Deusa",
+     "a": "M. Kranevitter",
+     "min": 87
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "boca",
+   "b": "defensa",
+   "ga": 3,
+   "gb": 2,
+   "seed": 2026203,
+   "dur": 32.0,
+   "goals": [
+    {
+     "team": "boca",
+     "s": "ARANDA",
+     "n": "T. Aranda",
+     "a": "M. Gimenez",
+     "min": 6
+    },
+    {
+     "team": "defensa",
+     "s": "MOLINAS",
+     "n": "A. Molinas",
+     "a": "F. Rom\u00e1n",
+     "min": 20
+    },
+    {
+     "team": "boca",
+     "s": "ASCACIBAR",
+     "n": "S. Ascacibar",
+     "a": "L. Blanco",
+     "min": 44
+    },
+    {
+     "team": "boca",
+     "s": "PAYAL",
+     "n": "J. Payal",
+     "a": "R. Battaglia",
+     "min": 61
+    },
+    {
+     "team": "defensa",
+     "s": "L\u00d3PEZ",
+     "n": "J. L\u00f3pez",
+     "a": null,
+     "min": 79
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "gimnasia",
+   "b": "river",
+   "ga": 2,
+   "gb": 1,
+   "seed": 2026204,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "gimnasia",
+     "s": "SEOANE",
+     "n": "M. Seoane",
+     "a": null,
+     "min": 25
+    },
+    {
+     "team": "gimnasia",
+     "s": "JANSON",
+     "n": "L. Janson",
+     "a": "L. Mamut",
+     "min": 40
+    },
+    {
+     "team": "river",
+     "s": "GALV\u00c1N",
+     "n": "T. Galv\u00e1n",
+     "a": null,
+     "min": 59
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "banfield",
+   "b": "argentinos",
+   "ga": 1,
+   "gb": 6,
+   "seed": 2026205,
+   "dur": 35.2,
+   "goals": [
+    {
+     "team": "argentinos",
+     "s": "MANCUELLO",
+     "n": "F. Mancuello",
+     "a": "K. Coronel",
+     "min": 4
+    },
+    {
+     "team": "argentinos",
+     "s": "GUTI\u00c9RREZ",
+     "n": "F. Guti\u00e9rrez",
+     "a": "E. Viveros",
+     "min": 8
+    },
+    {
+     "team": "argentinos",
+     "s": "PORCEL",
+     "n": "D. Porcel",
+     "a": "R. Kida",
+     "min": 20
+    },
+    {
+     "team": "argentinos",
+     "s": "GUTI\u00c9RREZ",
+     "n": "F. Guti\u00e9rrez",
+     "a": "J. Gho",
+     "min": 34
+    },
+    {
+     "team": "argentinos",
+     "s": "GHO",
+     "n": "J. Gho",
+     "a": null,
+     "min": 57
+    },
+    {
+     "team": "banfield",
+     "s": "\u00c1LVAREZ",
+     "n": "F. \u00c1lvarez",
+     "a": "S. Esquivel",
+     "min": 63
+    },
+    {
+     "team": "argentinos",
+     "s": "MANCUELLO",
+     "n": "F. Mancuello",
+     "a": null,
+     "min": 81
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "central",
+   "b": "sanlorenzo",
+   "ga": 2,
+   "gb": 0,
+   "seed": 2026206,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "central",
+     "s": "KOMAR",
+     "n": "J. Komar",
+     "a": "V. Pizarro",
+     "min": 25
+    },
+    {
+     "team": "central",
+     "s": "GIM\u00c9NEZ",
+     "n": "J. Gim\u00e9nez",
+     "a": null,
+     "min": 83
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "belgrano",
+   "b": "lanus",
+   "ga": 1,
+   "gb": 1,
+   "seed": 2026207,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "belgrano",
+     "s": "PASSERINI",
+     "n": "L. Passerini",
+     "a": null,
+     "min": 25
+    },
+    {
+     "team": "lanus",
+     "s": "LAPLACE",
+     "n": "T. Laplace",
+     "a": "M. Sep\u00falveda",
+     "min": 67
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "newells",
+   "b": "huracan",
+   "ga": 0,
+   "gb": 3,
+   "seed": 2026208,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "huracan",
+     "s": "CAMPO",
+     "n": "I. Campo",
+     "a": "F. Kalinger",
+     "min": 4
+    },
+    {
+     "team": "huracan",
+     "s": "BISANZ",
+     "n": "J. Bisanz",
+     "a": null,
+     "min": 16
+    },
+    {
+     "team": "huracan",
+     "s": "OJEDA",
+     "n": "E. Ojeda",
+     "a": "F. Pereyra",
+     "min": 68
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "tigre",
+   "b": "velez",
+   "ga": 0,
+   "gb": 2,
+   "seed": 2026209,
+   "dur": 27.3,
+   "goals": [
+    {
+     "team": "velez",
+     "s": "SILVERO",
+     "n": "T. Silvero",
+     "a": "F. Sanguinetti",
+     "min": 4
+    },
+    {
+     "team": "velez",
+     "s": "LANZINI",
+     "n": "M. Lanzini",
+     "a": null,
+     "min": 87
+    }
+   ],
+   "fecha": 2
+  },
+  {
+   "a": "estudiantes",
+   "b": "union",
+   "ga": 3,
+   "gb": 0,
+   "seed": 2026300,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "estudiantes",
+     "s": "CARRILLO",
+     "n": "G. Carrillo",
+     "a": "B. Rodr\u00edguez",
+     "min": 46
+    },
+    {
+     "team": "estudiantes",
+     "s": "SAGUES",
+     "n": "B. Sagues",
+     "a": "M. Monsalve",
+     "min": 74
+    },
+    {
+     "team": "estudiantes",
+     "s": "TOBIO BURGOS",
+     "n": "J. Tobio Burgos",
+     "a": "S. N\u00fa\u00f1ez",
+     "min": 89
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "platense",
+   "b": "talleres",
+   "ga": 1,
+   "gb": 3,
+   "seed": 2026301,
+   "dur": 30.5,
+   "goals": [
+    {
+     "team": "talleres",
+     "s": "VALOYES",
+     "n": "D. Valoyes",
+     "a": null,
+     "min": 29
+    },
+    {
+     "team": "platense",
+     "s": "GIM\u00c9NEZ",
+     "n": "L. Gim\u00e9nez",
+     "a": "F. Zapiola",
+     "min": 41
+    },
+    {
+     "team": "talleres",
+     "s": "CHIAVASSA",
+     "n": "E. Chiavassa",
+     "a": null,
+     "min": 60
+    },
+    {
+     "team": "talleres",
+     "s": "VALOYES",
+     "n": "D. Valoyes",
+     "a": "A. Schott",
+     "min": 79
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "independiente",
+   "b": "defensa",
+   "ga": 2,
+   "gb": 1,
+   "seed": 2026302,
+   "dur": 28.9,
+   "goals": [
+    {
+     "team": "independiente",
+     "s": "MEZA",
+     "n": "M. Meza",
+     "a": null,
+     "min": 4
+    },
+    {
+     "team": "independiente",
+     "s": "MORALES",
+     "n": "I. Morales",
+     "a": "J. Fedorco",
+     "min": 17
+    },
+    {
+     "team": "defensa",
+     "s": "P\u00c9REZ",
+     "n": "C. P\u00e9rez",
+     "a": "S. Sosa",
+     "min": 46
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "gimnasia",
+   "b": "racing",
+   "ga": 5,
+   "gb": 1,
+   "seed": 2026303,
+   "dur": 33.6,
+   "goals": [
+    {
+     "team": "racing",
+     "s": "VERGARA",
+     "n": "D. Vergara",
+     "a": null,
+     "min": 25
+    },
+    {
+     "team": "gimnasia",
+     "s": "TORRES",
+     "n": "F. Torres",
+     "a": null,
+     "min": 36
+    },
+    {
+     "team": "gimnasia",
+     "s": "MAX",
+     "n": "A. Max",
+     "a": "J. Cortazzo",
+     "min": 48
+    },
+    {
+     "team": "gimnasia",
+     "s": "ZALAZAR",
+     "n": "M. Zalazar",
+     "a": "I. Fern\u00e1ndez",
+     "min": 56
+    },
+    {
+     "team": "gimnasia",
+     "s": "SCHELOTTO",
+     "n": "N. Schelotto",
+     "a": "P. Aguiar",
+     "min": 81
+    },
+    {
+     "team": "gimnasia",
+     "s": "COLAZO",
+     "n": "A. Colazo",
+     "a": null,
+     "min": 86
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "boca",
+   "b": "argentinos",
+   "ga": 2,
+   "gb": 2,
+   "seed": 2026304,
+   "dur": 30.5,
+   "goals": [
+    {
+     "team": "argentinos",
+     "s": "MOLINA",
+     "n": "T. Molina",
+     "a": null,
+     "min": 15
+    },
+    {
+     "team": "argentinos",
+     "s": "GIM\u00c9NEZ",
+     "n": "M. Gim\u00e9nez",
+     "a": "D. Porcel",
+     "min": 22
+    },
+    {
+     "team": "boca",
+     "s": "DELGADO",
+     "n": "M. Delgado",
+     "a": "L. Paredes",
+     "min": 37
+    },
+    {
+     "team": "boca",
+     "s": "LOZANO",
+     "n": "L. Lozano",
+     "a": "C. Rey",
+     "min": 71
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "central",
+   "b": "river",
+   "ga": 2,
+   "gb": 3,
+   "seed": 2026305,
+   "dur": 32.0,
+   "goals": [
+    {
+     "team": "central",
+     "s": "RODR\u00cdGUEZ",
+     "n": "A. Rodr\u00edguez",
+     "a": "F. Carnicero",
+     "min": 26
+    },
+    {
+     "team": "river",
+     "s": "RIVERO",
+     "n": "L. Rivero",
+     "a": "T. Galv\u00e1n",
+     "min": 32
+    },
+    {
+     "team": "river",
+     "s": "PORTILLO",
+     "n": "J. Portillo",
+     "a": null,
+     "min": 50
+    },
+    {
+     "team": "river",
+     "s": "MART\u00cdNEZ QUARTA",
+     "n": "L. Mart\u00ednez Quarta",
+     "a": "F. Vera",
+     "min": 73
+    },
+    {
+     "team": "central",
+     "s": "PIZARRO",
+     "n": "V. Pizarro",
+     "a": null,
+     "min": 80
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "banfield",
+   "b": "lanus",
+   "ga": 3,
+   "gb": 2,
+   "seed": 2026306,
+   "dur": 32.0,
+   "goals": [
+    {
+     "team": "lanus",
+     "s": "MEDINA",
+     "n": "A. Medina",
+     "a": "J. Mujica",
+     "min": 39
+    },
+    {
+     "team": "banfield",
+     "s": "ADORYAN",
+     "n": "T. Adoryan",
+     "a": null,
+     "min": 56
+    },
+    {
+     "team": "banfield",
+     "s": "SALAZAR",
+     "n": "D. Salazar",
+     "a": null,
+     "min": 60
+    },
+    {
+     "team": "banfield",
+     "s": "G\u00d3MEZ",
+     "n": "L. G\u00f3mez",
+     "a": "I. Pais",
+     "min": 67
+    },
+    {
+     "team": "lanus",
+     "s": "DOM\u00cdNGUEZ",
+     "n": "T. Dom\u00ednguez",
+     "a": "T. Balbuena",
+     "min": 71
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "newells",
+   "b": "sanlorenzo",
+   "ga": 0,
+   "gb": 5,
+   "seed": 2026307,
+   "dur": 32.0,
+   "goals": [
+    {
+     "team": "sanlorenzo",
+     "s": "AUZMENDI",
+     "n": "R. Auzmendi",
+     "a": null,
+     "min": 21
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "ZABALLA",
+     "n": "I. Zaballa",
+     "a": null,
+     "min": 37
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "PERRUZZI",
+     "n": "I. Perruzzi",
+     "a": "E. Cerutti",
+     "min": 45
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "AUZMENDI",
+     "n": "R. Auzmendi",
+     "a": "N. Tripichio",
+     "min": 72
+    },
+    {
+     "team": "sanlorenzo",
+     "s": "DEL PRETE",
+     "n": "G. Del Prete",
+     "a": "M. De Ritis",
+     "min": 77
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "belgrano",
+   "b": "velez",
+   "ga": 1,
+   "gb": 4,
+   "seed": 2026308,
+   "dur": 32.0,
+   "goals": [
+    {
+     "team": "velez",
+     "s": "GODOY",
+     "n": "D. Godoy",
+     "a": "S. Escobar",
+     "min": 27
+    },
+    {
+     "team": "velez",
+     "s": "GODOY",
+     "n": "D. Godoy",
+     "a": "R. Aliendro",
+     "min": 35
+    },
+    {
+     "team": "velez",
+     "s": "POLICELLA",
+     "n": "J. Policella",
+     "a": null,
+     "min": 63
+    },
+    {
+     "team": "belgrano",
+     "s": "GUTIERREZ",
+     "n": "L. Gutierrez",
+     "a": "F. Gonzalez Metilli",
+     "min": 69
+    },
+    {
+     "team": "velez",
+     "s": "MART\u00cdNEZ",
+     "n": "R. Mart\u00ednez",
+     "a": "L. Robertone",
+     "min": 76
+    }
+   ],
+   "fecha": 3
+  },
+  {
+   "a": "tigre",
+   "b": "huracan",
+   "ga": 1,
+   "gb": 3,
+   "seed": 2026309,
+   "dur": 30.5,
+   "goals": [
+    {
+     "team": "tigre",
+     "s": "LASO",
+     "n": "J. Laso",
+     "a": "S. Rivero",
+     "min": 19
+    },
+    {
+     "team": "huracan",
+     "s": "PUSSETTO",
+     "n": "I. Pussetto",
+     "a": "L. Gil",
+     "min": 33
+    },
+    {
+     "team": "huracan",
+     "s": "BARTICCIOTTO",
+     "n": "B. Barticciotto",
+     "a": null,
+     "min": 71
+    },
+    {
+     "team": "huracan",
+     "s": "CAICEDO",
+     "n": "J. Caicedo",
+     "a": null,
+     "min": 88
+    }
+   ],
+   "fecha": 3
+  }
+ ],
+ "jdf": {
+  "1": {
+   "n": "J. Caicedo",
+   "team": "huracan",
+   "g": 2,
+   "a": 0,
+   "rival": "central",
+   "score": "ROSARIO CENTRAL 2-4 HURACAN"
+  },
+  "2": {
+   "n": "F. Mancuello",
+   "team": "argentinos",
+   "g": 2,
+   "a": 0,
+   "rival": "banfield",
+   "score": "BANFIELD 1-6 ARGENTINOS"
+  },
+  "3": {
+   "n": "R. Auzmendi",
+   "team": "sanlorenzo",
+   "g": 2,
+   "a": 0,
+   "rival": "newells",
+   "score": "NEWELL'S 0-5 SAN LORENZO"
+  }
+ }
+}

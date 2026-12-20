@@ -1,0 +1,6258 @@
+{
+"boca": [
+{
+"n": "J. García",
+"s": "GARCÍA",
+"full": "Javier García",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "Á. Montero",
+"s": "MONTERO",
+"full": "Álvaro Montero",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "A. Marchesín",
+"s": "MARCHESÍN",
+"full": "Agustín Marchesín",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "L. Brey",
+"s": "BREY",
+"full": "Leandro Brey",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Fernando Rodríguez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Figal",
+"s": "FIGAL",
+"full": "Jorge Figal",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Costa",
+"s": "COSTA",
+"full": "Ayrton Costa",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "L. Blanco",
+"s": "BLANCO",
+"full": "Lautaro Blanco",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Pellegrino",
+"s": "PELLEGRINO",
+"full": "Marco Pellegrino",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Lozano",
+"s": "LOZANO",
+"full": "Leandro Lozano",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Di Lollo",
+"s": "DI LOLLO",
+"full": "Lautaro Di Lollo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "D. Gorosito",
+"s": "GOROSITO",
+"full": "Dylan Gorosito",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Herrera",
+"s": "HERRERA",
+"full": "Facundo Herrera",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. Satas",
+"s": "SATAS",
+"full": "Matías Satas",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "G. Paoli",
+"s": "PAOLI",
+"full": "Gian Paoli",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "B. Blum Macías",
+"s": "BLUM MACÍAS",
+"full": "Baltazar Blum Macías",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "C. Rey",
+"s": "REY",
+"full": "Camilo Rey",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "R. Battaglia",
+"s": "BATTAGLIA",
+"full": "Rodrigo Battaglia",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Paredes",
+"s": "PAREDES",
+"full": "Leandro Paredes",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "C. Palacios",
+"s": "PALACIOS",
+"full": "Carlos Palacios",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Ascacibar",
+"s": "ASCACIBAR",
+"full": "Santiago Ascacibar",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Belmonte",
+"s": "BELMONTE",
+"full": "Tomás Belmonte",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Braida",
+"s": "BRAIDA",
+"full": "Malcom Braida",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "W. Alarcón",
+"s": "ALARCÓN",
+"full": "William Alarcón",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Velasco",
+"s": "VELASCO",
+"full": "Alan Velasco",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Delgado",
+"s": "DELGADO",
+"full": "Milton Delgado",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Gonzalez",
+"s": "GONZALEZ",
+"full": "Dante Gonzalez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "T. Aranda",
+"s": "ARANDA",
+"full": "Tomás Aranda",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "G. Márquez",
+"s": "MÁRQUEZ",
+"full": "Gonzalo Tomás Márquez",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "M. Calegari",
+"s": "CALEGARI",
+"full": "Matias Calegari",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "L. Mendieta",
+"s": "MENDIETA",
+"full": "Lautaro Mendieta",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "S. Villa",
+"s": "VILLA",
+"full": "Sebastián Villa",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "E. Valencia",
+"s": "VALENCIA",
+"full": "Enner Valencia",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "Á. Romero",
+"s": "ROMERO",
+"full": "Ángel Romero",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Bareiro",
+"s": "BAREIRO",
+"full": "Adam Bareiro",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Merentiel",
+"s": "MERENTIEL",
+"full": "Miguel Merentiel",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Gimenez",
+"s": "GIMENEZ",
+"full": "Milton Gimenez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Payal",
+"s": "PAYAL",
+"full": "Juan Payal",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Ruíz",
+"s": "RUÍZ",
+"full": "Joaquín Ruíz",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "L. Flores",
+"s": "FLORES",
+"full": "Leonel Flores",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "J. Piñeyro",
+"s": "PIÑEYRO",
+"full": "Joaquín Piñeyro",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "K. Ferreira",
+"s": "FERREIRA",
+"full": "Kevin Ferreira",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "R. Bacidalupe",
+"s": "BACIDALUPE",
+"full": "Rodrigo Bacidalupe",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "S. Ventos",
+"s": "VENTOS",
+"full": "Silvio Miguel Ventos",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "J. Pussetto Schramm",
+"s": "PUSSETTO SCHRAMM",
+"full": "Juan Augusto Pussetto Schramm",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "F. Pérez",
+"s": "PÉREZ",
+"full": "Franco Sebastián Pérez",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "L. Bianco",
+"s": "BIANCO",
+"full": "Lautaro Facundo Bianco",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"river": [
+{
+"n": "E. Centuríon",
+"s": "CENTURÍON",
+"full": "Ezequiel Centuríon",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "S. Beltrán",
+"s": "BELTRÁN",
+"full": "Santiago Beltrán",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "F. Jaroszewicz",
+"s": "JAROSZEWICZ",
+"full": "Franco Jaroszewicz",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "N. Otamendi",
+"s": "OTAMENDI",
+"full": "Nicolás Otamendi",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Acuña",
+"s": "ACUÑA",
+"full": "Marcos Acuña",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Portillo",
+"s": "PORTILLO",
+"full": "Juan Portillo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. González",
+"s": "GONZÁLEZ",
+"full": "Giovanni González",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Martínez Quarta",
+"s": "MARTÍNEZ QUARTA",
+"full": "Lucas Martínez Quarta",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Montiel",
+"s": "MONTIEL",
+"full": "Gonzalo Montiel",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Ortega",
+"s": "ORTEGA",
+"full": "Francisco Ortega",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Palacio",
+"s": "PALACIO",
+"full": "Tobías Palacio",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Rivero",
+"s": "RIVERO",
+"full": "Lautaruo Rivero",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Obregón",
+"s": "OBREGÓN",
+"full": "Lucas Obregón",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. González",
+"s": "GONZÁLEZ",
+"full": "Facundo González",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "Á. Susano",
+"s": "SUSANO",
+"full": "Ángel Susano",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "L. Flores",
+"s": "FLORES",
+"full": "Lucas Flores",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "T. Salvatierra",
+"s": "SALVATIERRA",
+"full": "Thiago Salvatierra",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "B. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Benjamín Rodríguez",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "J. Meza",
+"s": "MEZA",
+"full": "Juan Meza",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "M. Arambarri",
+"s": "ARAMBARRI",
+"full": "Mauro Arambarri",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Vera",
+"s": "VERA",
+"full": "Fausto Vera",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Almada",
+"s": "ALMADA",
+"full": "Thiago Almada",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Beltrán",
+"s": "BELTRÁN",
+"full": "Lucas Beltrán",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Moreno",
+"s": "MORENO",
+"full": "Aníbal Moreno",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Galván",
+"s": "GALVÁN",
+"full": "Tomás Galván",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Acosta",
+"s": "ACOSTA",
+"full": "Thiago Acosta",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Espíndola",
+"s": "ESPÍNDOLA",
+"full": "Santiago Espíndola",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "J. Spiff",
+"s": "SPIFF",
+"full": "Jonathan Spiff",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "L. Silva",
+"s": "SILVA",
+"full": "Lucas Silva",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "V. Lucero",
+"s": "LUCERO",
+"full": "Valentín Lucero",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Soria",
+"s": "SORIA",
+"full": "Maximiliano Antonio Soria",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "E. Nuñez",
+"s": "NUÑEZ",
+"full": "Elias Carlos Nuñez",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "A. González",
+"s": "GONZÁLEZ",
+"full": "Alexis González",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "S. Driussi",
+"s": "DRIUSSI",
+"full": "Sebastián Driussi",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "Á. Correa",
+"s": "CORREA",
+"full": "Ángel Correa",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "R. Borré",
+"s": "BORRÉ",
+"full": "Rafael Borré",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Ruberto",
+"s": "RUBERTO",
+"full": "Agustín Ruberto",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "T. Andrada",
+"s": "ANDRADA",
+"full": "Tobías Andrada",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "F. Esquivel",
+"s": "ESQUIVEL",
+"full": "Felipe Esquivel",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "L. Pereyra",
+"s": "PEREYRA",
+"full": "Lautaro Pereyra",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "T. Goytia",
+"s": "GOYTIA",
+"full": "Tobias Goytia",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+}
+],
+"racing": [
+{
+"n": "F. Cambeses",
+"s": "CAMBESES",
+"full": "Facundo Cambeses",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Tagliamonte",
+"s": "TAGLIAMONTE",
+"full": "Matías Tagliamonte",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Gómez",
+"s": "GÓMEZ",
+"full": "Francisco Gómez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "T. De Bellis",
+"s": "DE BELLIS",
+"full": "Thiago De Bellis",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "P. Espino",
+"s": "ESPINO",
+"full": "Pacha Espino",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "N. Colombo",
+"s": "COLOMBO",
+"full": "Nazareno Colombo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Barinaga",
+"s": "BARINAGA",
+"full": "Juan Barinaga",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Pérez",
+"s": "PÉREZ",
+"full": "Matías Pérez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Di Cesare",
+"s": "DI CESARE",
+"full": "Marco Di Cesare",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "E. Cannavo",
+"s": "CANNAVO",
+"full": "Ezequiel Cannavo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Escudero",
+"s": "ESCUDERO",
+"full": "Gonzalo Escudero",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "B. González",
+"s": "GONZÁLEZ",
+"full": "Benjamín González",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Martínez",
+"s": "MARTÍNEZ",
+"full": "Mateo Martínez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Tello",
+"s": "TELLO",
+"full": "Alejandro Tello",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "M. Kranevitter",
+"s": "KRANEVITTER",
+"full": "Matías Kranevitter",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Zaracho",
+"s": "ZARACHO",
+"full": "Matías Zaracho",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Lodico",
+"s": "LODICO",
+"full": "Gastón Lodico",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Miljevic",
+"s": "MILJEVIC",
+"full": "Matko Miljevic",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Ortegoza",
+"s": "ORTEGOZA",
+"full": "Diego Ortegoza",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Adrián Fernández",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Ignacio Agustin Rodríguez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Pérez",
+"s": "PÉREZ",
+"full": "Leonel Pérez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Forneris",
+"s": "FORNERIS",
+"full": "Alan Forneris",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "B. Perez",
+"s": "PEREZ",
+"full": "Bautista Perez",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "G. Leiva",
+"s": "LEIVA",
+"full": "Gonzalo Leiva",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "S. Aguirre",
+"s": "AGUIRRE",
+"full": "Santino Benjamín Aguirre",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "A. Yegros",
+"s": "YEGROS",
+"full": "Alexis Ariel Yegros",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "A. Martínez",
+"s": "MARTÍNEZ",
+"full": "Adrián Martínez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "D. Vergara",
+"s": "VERGARA",
+"full": "Duván Vergara",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Conechny",
+"s": "CONECHNY",
+"full": "Tomás Conechny",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Díaz",
+"s": "DÍAZ",
+"full": "Lautaro Díaz",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "V. Carboni",
+"s": "CARBONI",
+"full": "Valentin Carboni",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "E. Torres",
+"s": "TORRES",
+"full": "Elías Torres",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Volpe",
+"s": "VOLPE",
+"full": "Galo Volpe",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "F. Fraga",
+"s": "FRAGA",
+"full": "Francisco Fraga",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "L. Córdoba",
+"s": "CÓRDOBA",
+"full": "Leandro Córdoba",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "E. Pérez",
+"s": "PÉREZ",
+"full": "Ezequiel Pérez",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "D. Campo Deusa",
+"s": "CAMPO DEUSA",
+"full": "Driden Alberto Campo Deusa",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"independiente": [
+{
+"n": "R. Rey",
+"s": "REY",
+"full": "Rodrigo Rey",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "S. Mele",
+"s": "MELE",
+"full": "Santiago Mele",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Blázquez",
+"s": "BLÁZQUEZ",
+"full": "Joaquín Blázquez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "S. Arias",
+"s": "ARIAS",
+"full": "Santiago Arias",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Godoy",
+"s": "GODOY",
+"full": "Leonardo Godoy",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Valdez",
+"s": "VALDEZ",
+"full": "Sebastián Valdez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "F. Calderon",
+"s": "CALDERON",
+"full": "Franco Calderon",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "N. Banegas",
+"s": "BANEGAS",
+"full": "Nahuel Banegas",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "J. Fedorco",
+"s": "FEDORCO",
+"full": "Juan Fedorco",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Zabala",
+"s": "ZABALA",
+"full": "Facundo Zabala",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. De Irastorza",
+"s": "DE IRASTORZA",
+"full": "Jonathan De Irastorza",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Bordón",
+"s": "BORDÓN",
+"full": "Gonzalo Bordón",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Closter",
+"s": "CLOSTER",
+"full": "Fernando Closter",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "J. Velárdez",
+"s": "VELÁRDEZ",
+"full": "Joshua Velárdez",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "J. Arrayago",
+"s": "ARRAYAGO",
+"full": "Juan Migue Arrayago",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "R. Martino",
+"s": "MARTINO",
+"full": "Ramiro Martino",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "I. Marcone",
+"s": "MARCONE",
+"full": "Iván Marcone",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Cabral",
+"s": "CABRAL",
+"full": "Luciano Cabral",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Pérez",
+"s": "PÉREZ",
+"full": "Mateo Pérez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Martinez",
+"s": "MARTINEZ",
+"full": "Ruben Martinez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "T. Parmo",
+"s": "PARMO",
+"full": "Tomás Parmo",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "L. Millán",
+"s": "MILLÁN",
+"full": "Lautaro Millán",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Medina",
+"s": "MEDINA",
+"full": "Joel Medina",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "J. Palais",
+"s": "PALAIS",
+"full": "Josias Palais",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Machuca",
+"s": "MACHUCA",
+"full": "Matheo Machuca",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "F. Cruz",
+"s": "CRUZ",
+"full": "Facundo Lionel Cruz",
+"pos": "M",
+"wg": 0.6,
+"wa": 1.2
+},
+{
+"n": "M. Meza",
+"s": "MEZA",
+"full": "Maximiliano Meza",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "C. Ávila",
+"s": "ÁVILA",
+"full": "Chimy Ávila",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "I. Morales",
+"s": "MORALES",
+"full": "Iván Morales",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "I. Machuca",
+"s": "MACHUCA",
+"full": "Imanol Machuca",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "S. Montiel",
+"s": "MONTIEL",
+"full": "Santiago Montiel",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Abaldo",
+"s": "ABALDO",
+"full": "Matías Abaldo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "S. Bodnar",
+"s": "BODNAR",
+"full": "Simón Bodnar",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "H. Junco",
+"s": "JUNCO",
+"full": "Horacio Junco",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "F. Tempone",
+"s": "TEMPONE",
+"full": "Felipe Tempone",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+}
+],
+"sanlorenzo": [
+{
+"n": "J. Devecchi",
+"s": "DEVECCHI",
+"full": "José Devecchi",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Clemente",
+"s": "CLEMENTE",
+"full": "Mateo Clemente",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "D. Herrera",
+"s": "HERRERA",
+"full": "Daniel Herrera",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "E. Amor",
+"s": "AMOR",
+"full": "Emiliano Amor",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "D. Arboleda",
+"s": "ARBOLEDA",
+"full": "Danilo Arboleda",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Hernández",
+"s": "HERNÁNDEZ",
+"full": "Gastón Hernández",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Corujo",
+"s": "CORUJO",
+"full": "Guzmán Corujo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Lorenzón",
+"s": "LORENZÓN",
+"full": "Franco Lorenzón",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "E. Herrera",
+"s": "HERRERA",
+"full": "Ezequiel Herrera",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. De Ritis",
+"s": "DE RITIS",
+"full": "Mathías De Ritis",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "O. Arias",
+"s": "ARIAS",
+"full": "Oscar Arias",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Cordoba",
+"s": "CORDOBA",
+"full": "Alejo Cordoba",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "R. Pedroza",
+"s": "PEDROZA",
+"full": "Ramiro Pedroza",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "T. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Teo Rodríguez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "N. Blanco",
+"s": "BLANCO",
+"full": "Nicolás Blanco",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "G. Romero",
+"s": "ROMERO",
+"full": "Gustavo Romero",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "N. Tripichio",
+"s": "TRIPICHIO",
+"full": "Nicolas Tripichio",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Álvarez",
+"s": "ÁLVAREZ",
+"full": "Juan Ignacio Álvarez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Barrios",
+"s": "BARRIOS",
+"full": "Nahuel Barrios",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "C. Insaurralde",
+"s": "INSAURRALDE",
+"full": "Carlos Insaurralde",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Farías",
+"s": "FARÍAS",
+"full": "Facundo Farías",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "G. Abrego",
+"s": "ABREGO",
+"full": "Gonzalo Abrego",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Alassia",
+"s": "ALASSIA",
+"full": "Gonzalo Alassia",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Rio",
+"s": "RIO",
+"full": "Martin Rio",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Cardillo",
+"s": "CARDILLO",
+"full": "Mauricio Cardillo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "U. Ojeda",
+"s": "OJEDA",
+"full": "Uriel Ojeda",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "J. Rattalino",
+"s": "RATTALINO",
+"full": "Juan Rattalino",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. Perruzzi",
+"s": "PERRUZZI",
+"full": "Ignacio Perruzzi",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Gulli",
+"s": "GULLI",
+"full": "Facundo Gulli",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. Zaballa",
+"s": "ZABALLA",
+"full": "Ignacio Zaballa",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "E. Cerutti",
+"s": "CERUTTI",
+"full": "Ezequiel Cerutti",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "D. Herazo",
+"s": "HERAZO",
+"full": "Diego Herazo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Del Prete",
+"s": "DEL PRETE",
+"full": "Gustavo Del Prete",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Cuello",
+"s": "CUELLO",
+"full": "Alexis Cuello",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "R. Auzmendi",
+"s": "AUZMENDI",
+"full": "Rodrigo Auzmendi",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Perugini",
+"s": "PERUGINI",
+"full": "Thiago Perugini",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "A. Ladstatter",
+"s": "LADSTATTER",
+"full": "Agustín Ladstatter",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Salinardi",
+"s": "SALINARDI",
+"full": "Branco Salinardi",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "E. Salas",
+"s": "SALAS",
+"full": "Enzo Alan Salas",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"estudiantes": [
+{
+"n": "F. Muslera",
+"s": "MUSLERA",
+"full": "Fernando Muslera",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Iacovich",
+"s": "IACOVICH",
+"full": "Fabricio Iacovich",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "R. Borzone",
+"s": "BORZONE",
+"full": "Rodrigo Borzone",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "T. Van Der Tuin",
+"s": "VAN DER TUIN",
+"full": "Tiziano Van Der Tuin",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Rojo",
+"s": "ROJO",
+"full": "Marcos Rojo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "R. Funes Mori",
+"s": "FUNES MORI",
+"full": "Ramiro Funes Mori",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. González Pírez",
+"s": "GONZÁLEZ PÍREZ",
+"full": "Leandro González Pírez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Pereyra",
+"s": "PEREYRA",
+"full": "Joaquín Pereyra",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "S. Arzamendia",
+"s": "ARZAMENDIA",
+"full": "Santiago Arzamendia",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "E. Meza",
+"s": "MEZA",
+"full": "Eric Meza",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Benedetti",
+"s": "BENEDETTI",
+"full": "Gastón Benedetti",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "E. Mancuso",
+"s": "MANCUSO",
+"full": "Eros Mancuso",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "S. Núñez",
+"s": "NÚÑEZ",
+"full": "Santiago Núñez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "V. Pierani",
+"s": "PIERANI",
+"full": "Valente Pierani",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Messina",
+"s": "MESSINA",
+"full": "Faustino Messina",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. Magdaleno",
+"s": "MAGDALENO",
+"full": "Matías Magdaleno",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "M. Desábato",
+"s": "DESÁBATO",
+"full": "Máximo Desábato",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Palacios",
+"s": "PALACIOS",
+"full": "Tomas Palacios",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Georgieff",
+"s": "GEORGIEFF",
+"full": "Jorge Nivar Georgieff",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "J. Sosa",
+"s": "SOSA",
+"full": "José Sosa",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Elías",
+"s": "ELÍAS",
+"full": "Jalil Elías",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Castro",
+"s": "CASTRO",
+"full": "Alexis Castro",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Piovi",
+"s": "PIOVI",
+"full": "Ezequiel Piovi",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Neves",
+"s": "NEVES",
+"full": "Gabriel Neves",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Palacios",
+"s": "PALACIOS",
+"full": "Tiago Palacios",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Monsalve",
+"s": "MONSALVE",
+"full": "Miguel Monsalve",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "B. Kociubinski",
+"s": "KOCIUBINSKI",
+"full": "Bautista Kociubinski",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "B. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Baltasar Rodríguez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "T. González",
+"s": "GONZÁLEZ",
+"full": "Thiago González",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "A. Atum",
+"s": "ATUM",
+"full": "Axel Atum",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "F. Basualdo",
+"s": "BASUALDO",
+"full": "Franco Basualdo",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "B. Molinari",
+"s": "MOLINARI",
+"full": "Bautista Molinari",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "C. Spalletta",
+"s": "SPALLETTA",
+"full": "Ciro Spalletta",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "B. Maliani",
+"s": "MALIANI",
+"full": "Benjamín Maliani",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Traina",
+"s": "TRAINA",
+"full": "Agustín Traina",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "L. Alcaraz Torres",
+"s": "ALCARAZ TORRES",
+"full": "Leandro Luciano Alcaraz Torres",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "G. Carrillo",
+"s": "CARRILLO",
+"full": "Guido Carrillo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Alario",
+"s": "ALARIO",
+"full": "Lucas Alario",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Correa",
+"s": "CORREA",
+"full": "Joaquín Correa",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "E. Cetre",
+"s": "CETRE",
+"full": "Edwin Cetre",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Gaich",
+"s": "GAICH",
+"full": "Adolfo Gaich",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Aguirre",
+"s": "AGUIRRE",
+"full": "Brian Aguirre",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Pérez",
+"s": "PÉREZ",
+"full": "Fabricio Pérez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Tobio Burgos",
+"s": "TOBIO BURGOS",
+"full": "Joaquín Tobio Burgos",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Sagues",
+"s": "SAGUES",
+"full": "Benjamín Sagues",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "F. Dominguez",
+"s": "DOMINGUEZ",
+"full": "Franco Dominguez",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "S. Crego",
+"s": "CREGO",
+"full": "Santino Crego",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "J. Fernández Soler",
+"s": "FERNÁNDEZ SOLER",
+"full": "Juan Fernández Soler",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "F. Silvetti",
+"s": "SILVETTI",
+"full": "Francisco Silvetti",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "E. Sanabria",
+"s": "SANABRIA",
+"full": "Enzo Agustín Sanabria",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"velez": [
+{
+"n": "T. Marchiori",
+"s": "MARCHIORI",
+"full": "Tomás Marchiori",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Sanguinetti",
+"s": "SANGUINETTI",
+"full": "Facundo Sanguinetti",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Villalba",
+"s": "VILLALBA",
+"full": "Franco Villalba",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "A. Cortez",
+"s": "CORTEZ",
+"full": "Agustín Cortez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.02
+},
+{
+"n": "Á. Busso",
+"s": "BUSSO",
+"full": "Álvaro Busso",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "E. Mammana",
+"s": "MAMMANA",
+"full": "Emanuel Mammana",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Magallán",
+"s": "MAGALLÁN",
+"full": "Lisandro Magallán",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "E. Gomez",
+"s": "GOMEZ",
+"full": "Elias Gomez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. García",
+"s": "GARCÍA",
+"full": "Joaquín García",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Gordon",
+"s": "GORDON",
+"full": "Jano Gordon",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Silvero",
+"s": "SILVERO",
+"full": "Thiago Silvero",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "L. Cristaldo",
+"s": "CRISTALDO",
+"full": "Leo Cristaldo",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "S. Escobar",
+"s": "ESCOBAR",
+"full": "Simon Escobar",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "A. Pereyra",
+"s": "PEREYRA",
+"full": "Alexis Pereyra",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "Benjamin Moyano",
+"s": "BENJAMIN MOYANO",
+"full": "Benjamin Moyano",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "D. Valdés",
+"s": "VALDÉS",
+"full": "Diego Valdés",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Lanzini",
+"s": "LANZINI",
+"full": "Manuel Lanzini",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Aliendro",
+"s": "ALIENDRO",
+"full": "Rodrigo Aliendro",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "C. Baeza",
+"s": "BAEZA",
+"full": "Claudio Baeza",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Robertone",
+"s": "ROBERTONE",
+"full": "Lucas Robertone",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Feler",
+"s": "FELER",
+"full": "Luca Feler",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "T. Villalba",
+"s": "VILLALBA",
+"full": "Thiago Villalba",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "T. Nosei Cordero",
+"s": "NOSEI CORDERO",
+"full": "Tomás Nosei Cordero",
+"pos": "M",
+"wg": 0.6,
+"wa": 1.2
+},
+{
+"n": "R. Martínez",
+"s": "MARTÍNEZ",
+"full": "Ronaldo Martínez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "M. Pellegrini",
+"s": "PELLEGRINI",
+"full": "Matías Pellegrini",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "Á. Verón",
+"s": "VERÓN",
+"full": "Álex Verón",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "D. Godoy",
+"s": "GODOY",
+"full": "Dilan Godoy",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Arias",
+"s": "ARIAS",
+"full": "Matías Arias",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "T. Aguirre",
+"s": "AGUIRRE",
+"full": "Thiago Aguirre",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "J. Policella",
+"s": "POLICELLA",
+"full": "Juan Policella",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "L. Piola",
+"s": "PIOLA",
+"full": "Lautaro Piola",
+"pos": "F",
+"wg": 1.44,
+"wa": 0.72
+},
+{
+"n": "S. Prima",
+"s": "PRIMA",
+"full": "Simon Prima",
+"pos": "F",
+"wg": 1.44,
+"wa": 0.72
+}
+],
+"huracan": [
+{
+"n": "H. Galíndez",
+"s": "GALÍNDEZ",
+"full": "Hernán Galíndez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "S. Meza",
+"s": "MEZA",
+"full": "Sebastián Meza",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "N. Durán",
+"s": "DURÁN",
+"full": "Nazareno Durán",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "H. Nervo",
+"s": "NERVO",
+"full": "Hugo Nervo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Blondel",
+"s": "BLONDEL",
+"full": "Lucas Blondel",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Pereyra",
+"s": "PEREYRA",
+"full": "Fabio Pereyra",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Vera",
+"s": "VERA",
+"full": "Federico Vera",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "C. Ibañez",
+"s": "IBAÑEZ",
+"full": "Cesar Ibañez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "D. Zabala",
+"s": "ZABALA",
+"full": "Daniel Zabala",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Lescano",
+"s": "LESCANO",
+"full": "Leandro Lescano",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "I. Campo",
+"s": "CAMPO",
+"full": "Ignacio Campo",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. Palazzo",
+"s": "PALAZZO",
+"full": "Máximo Palazzo",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. Soto",
+"s": "SOTO",
+"full": "Martín Soto",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "F. Martínez",
+"s": "MARTÍNEZ",
+"full": "Fabrizio Martínez",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "L. Gil",
+"s": "GIL",
+"full": "Leonardo Gil",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Rodrigo Fernández",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "Ó. Romero",
+"s": "ROMERO",
+"full": "Óscar Romero",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Ojeda",
+"s": "OJEDA",
+"full": "Emmanuel Ojeda",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Waller",
+"s": "WALLER",
+"full": "Facundo Waller",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Peralta",
+"s": "PERALTA",
+"full": "Thaiel Peralta",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "F. Kalinger",
+"s": "KALINGER",
+"full": "Facundo Kalinger",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Raynelli",
+"s": "RAYNELLI",
+"full": "Santino Raynelli",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "I. Pussetto",
+"s": "PUSSETTO",
+"full": "Ignacio Pussetto",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Caicedo",
+"s": "CAICEDO",
+"full": "Jordy Caicedo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Barticciotto",
+"s": "BARTICCIOTTO",
+"full": "Bruno Barticciotto",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Bisanz",
+"s": "BISANZ",
+"full": "Juan Bisanz",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "O. Cortés",
+"s": "CORTÉS",
+"full": "Oscar Cortés",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Mora",
+"s": "MORA",
+"full": "Lautaro Mora",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "T. Uribe Sanders",
+"s": "URIBE SANDERS",
+"full": "Tomás Natanael Uribe Sanders",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"newells": [
+{
+"n": "G. Arias",
+"s": "ARIAS",
+"full": "Gabriel Arias",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "J. Reinatti",
+"s": "REINATTI",
+"full": "Josué Reinatti",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Sciarini",
+"s": "SCIARINI",
+"full": "Francisco Sciarini",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.01
+},
+{
+"n": "R. Herrera",
+"s": "HERRERA",
+"full": "Rodrigo Herrera",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Giannetti",
+"s": "GIANNETTI",
+"full": "Lautaro Giannetti",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Escobar",
+"s": "ESCOBAR",
+"full": "Franco Escobar",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Salcedo",
+"s": "SALCEDO",
+"full": "Saúl Salcedo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Carrizo",
+"s": "CARRIZO",
+"full": "Lucas Carrizo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Ortega",
+"s": "ORTEGA",
+"full": "Martín Ortega",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "O. Salómon",
+"s": "SALÓMON",
+"full": "Oscar Salómon",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "N. Goitea",
+"s": "GOITEA",
+"full": "Nicolas Goitea",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Luciano",
+"s": "LUCIANO",
+"full": "Martín Luciano",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "I. Glavinovich",
+"s": "GLAVINOVICH",
+"full": "Ivan Glavinovich",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "B. Cabrera",
+"s": "CABRERA",
+"full": "Bruno Cabrera",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "V. Rosso",
+"s": "ROSSO",
+"full": "Valentín Andrés Rosso",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "N. Boretto",
+"s": "BORETTO",
+"full": "Néstor Martín Boretto",
+"pos": "D",
+"wg": 0.19,
+"wa": 0.36
+},
+{
+"n": "M. García",
+"s": "GARCÍA",
+"full": "Mateo García",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Montero",
+"s": "MONTERO",
+"full": "Alejo Montero",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Soñora",
+"s": "SOÑORA",
+"full": "Alan Soñora",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Esponda",
+"s": "ESPONDA",
+"full": "Marcelo Esponda",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Sotelo",
+"s": "SOTELO",
+"full": "David Sotelo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Gómez",
+"s": "GÓMEZ",
+"full": "Lucas Gómez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "V. Acuña",
+"s": "ACUÑA",
+"full": "Valentino Acuña",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Tirado",
+"s": "TIRADO",
+"full": "Fabricio Tirado",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "L. Regiardo",
+"s": "REGIARDO",
+"full": "Luca Regiardo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Mattar",
+"s": "MATTAR",
+"full": "Jerónimo Mattar",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "B. Benedetto",
+"s": "BENEDETTO",
+"full": "Blas Benedetto",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Villalba",
+"s": "VILLALBA",
+"full": "Mateo Villalba",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "T. Viola",
+"s": "VIOLA",
+"full": "Tomás Viola",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "A. Mereles Vivas",
+"s": "MERELES VIVAS",
+"full": "Alan Mauricio Mereles Vivas",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "J. Ramírez",
+"s": "RAMÍREZ",
+"full": "Juan Ramírez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "W. Mazzantti",
+"s": "MAZZANTTI",
+"full": "Walter Mazzantti",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Cóccaro",
+"s": "CÓCCARO",
+"full": "Matías Cóccaro",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Rios",
+"s": "RIOS",
+"full": "Lautaro Rios",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "S. Solari",
+"s": "SOLARI",
+"full": "Santiago Solari",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "W. Núñez",
+"s": "NÚÑEZ",
+"full": "Walter Núñez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Russo",
+"s": "RUSSO",
+"full": "Jeronimo Russo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "F. Gauch",
+"s": "GAUCH",
+"full": "Facundo Gauch",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "F. Scarpeccio",
+"s": "SCARPECCIO",
+"full": "Francisco Scarpeccio",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Amadio",
+"s": "AMADIO",
+"full": "Joaquín Amadio",
+"pos": "F",
+"wg": 1.44,
+"wa": 0.72
+}
+],
+"central": [
+{
+"n": "A. Werner",
+"s": "WERNER",
+"full": "Axel Werner",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "J. Ledesma",
+"s": "LEDESMA",
+"full": "Jeremias Ledesma",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "D. Fernandez",
+"s": "FERNANDEZ",
+"full": "Damian Fernandez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Komar",
+"s": "KOMAR",
+"full": "Juan Komar",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Soto",
+"s": "SOTO",
+"full": "Alexis Soto",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Mallo",
+"s": "MALLO",
+"full": "Facundo Mallo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "E. Coronel",
+"s": "CORONEL",
+"full": "Emanuel Coronel",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "S. Zaracho",
+"s": "ZARACHO",
+"full": "Sebastian Zaracho",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Ávila",
+"s": "ÁVILA",
+"full": "Gastón Ávila",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Ramos",
+"s": "RAMOS",
+"full": "Lucas Ramos",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "A. Sández",
+"s": "SÁNDEZ",
+"full": "Agustín Sández",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Giménez",
+"s": "GIMÉNEZ",
+"full": "Juan Giménez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Raffin",
+"s": "RAFFIN",
+"full": "Luca Raffin",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "I. Ovando",
+"s": "OVANDO",
+"full": "Ignacio Ovando",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "E. Verón",
+"s": "VERÓN",
+"full": "Elías Verón",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "L. Rios",
+"s": "RIOS",
+"full": "Leonardo Rios",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "A. Güich",
+"s": "GÜICH",
+"full": "Alvaro Güich",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "Á. Di María",
+"s": "DI MARÍA",
+"full": "Ángel Di María",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "K. Gutiérrez",
+"s": "GUTIÉRREZ",
+"full": "Kevin Gutiérrez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "G. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Guillermo Fernández",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Cervi",
+"s": "CERVI",
+"full": "Franco Cervi",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Campaz",
+"s": "CAMPAZ",
+"full": "Jáminton Campaz",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Navarro",
+"s": "NAVARRO",
+"full": "Federico Navarro",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "V. Pizarro",
+"s": "PIZARRO",
+"full": "Vicente Pizarro",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Ibarra",
+"s": "IBARRA",
+"full": "Franco Ibarra",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Alan Rodríguez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "G. Duarte",
+"s": "DUARTE",
+"full": "Gaspar Duarte",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Cantizano",
+"s": "CANTIZANO",
+"full": "Giovanni Cantizano",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "F. Carnicero",
+"s": "CARNICERO",
+"full": "Felipe Carnicero",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Segovia",
+"s": "SEGOVIA",
+"full": "Santiago Segovia",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "P. Giaccone",
+"s": "GIACCONE",
+"full": "Paolo Giaccone",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "B. Cantero",
+"s": "CANTERO",
+"full": "Bautista Cantero",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "L. Osorio",
+"s": "OSORIO",
+"full": "Lautaro Osorio",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "M. Ruben",
+"s": "RUBEN",
+"full": "Marco Ruben",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Cabrera",
+"s": "CABRERA",
+"full": "Marcelo Cabrera",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "E. Copetti",
+"s": "COPETTI",
+"full": "Enzo Copetti",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Badaloni",
+"s": "BADALONI",
+"full": "Tomas Badaloni",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Julián Fernández",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+}
+],
+"talleres": [
+{
+"n": "E. Unsain",
+"s": "UNSAIN",
+"full": "Ezequiel Unsain",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Florentín",
+"s": "FLORENTÍN",
+"full": "Jeremías Florentín",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "S. Barbi",
+"s": "BARBI",
+"full": "Santino Barbi",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Yennerich",
+"s": "YENNERICH",
+"full": "Franco Yennerich",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Palomino",
+"s": "PALOMINO",
+"full": "José Palomino",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Catalán",
+"s": "CATALÁN",
+"full": "Matías Catalán",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Báez",
+"s": "BÁEZ",
+"full": "Gabriel Báez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Schott",
+"s": "SCHOTT",
+"full": "Augusto Schott",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "R. Riquelme",
+"s": "RIQUELME",
+"full": "Román Riquelme",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Santiago Fernández",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "V. Fascendini",
+"s": "FASCENDINI",
+"full": "Valentín Fascendini",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Maidana",
+"s": "MAIDANA",
+"full": "Alexandro Maidana",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Chamorro",
+"s": "CHAMORRO",
+"full": "Timoteo Chamorro",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "L. Ferrari",
+"s": "FERRARI",
+"full": "Lucio Ferrari",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "G. Nuccio",
+"s": "NUCCIO",
+"full": "Gonzalo Nuccio",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "T. Baroni",
+"s": "BARONI",
+"full": "Thiago Baroni",
+"pos": "D",
+"wg": 0.19,
+"wa": 0.36
+},
+{
+"n": "J. Salas",
+"s": "SALAS",
+"full": "Joaquín Samuel Salas",
+"pos": "D",
+"wg": 0.19,
+"wa": 0.36
+},
+{
+"n": "F. Fattori",
+"s": "FATTORI",
+"full": "Federico Fattori",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Cristaldo",
+"s": "CRISTALDO",
+"full": "Franco Cristaldo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Sforza",
+"s": "SFORZA",
+"full": "Juan Sforza",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Caceres",
+"s": "CACERES",
+"full": "Mateo Caceres",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Galarza",
+"s": "GALARZA",
+"full": "Alejandro Galarza",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Gomez",
+"s": "GOMEZ",
+"full": "Matias Gomez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Gallard",
+"s": "GALLARD",
+"full": "Jeremías Gallard",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Baroni",
+"s": "BARONI",
+"full": "Giovanni Baroni",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "L. Ortiz",
+"s": "ORTIZ",
+"full": "Lautaro Ortiz",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "B. Trey",
+"s": "TREY",
+"full": "Bruno Trey",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "D. Valoyes",
+"s": "VALOYES",
+"full": "Diego Valoyes",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "Rick",
+"s": "RICK",
+"full": "Rick",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "V. Depietri",
+"s": "DEPIETRI",
+"full": "Valentin Depietri",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Álvarez",
+"s": "ÁLVAREZ",
+"full": "Agustín Álvarez Martínez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "D. Ribera",
+"s": "RIBERA",
+"full": "Daniel Ribera",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "V. Dávila",
+"s": "DÁVILA",
+"full": "Valentín Dávila",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "I. Alastra",
+"s": "ALASTRA",
+"full": "Ignacio Alastra",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "E. Chiavassa",
+"s": "CHIAVASSA",
+"full": "Emiliano Chiavassa",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+}
+],
+"belgrano": [
+{
+"n": "T. Cardozo",
+"s": "CARDOZO",
+"full": "Thiago Cardozo",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Vincentini",
+"s": "VINCENTINI",
+"full": "Manuel Vincentini",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Daniele",
+"s": "DANIELE",
+"full": "Matías Daniele",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "S. Ferez",
+"s": "FEREZ",
+"full": "Santiago Ferez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "L. López",
+"s": "LÓPEZ",
+"full": "Lisandro López",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Ricca",
+"s": "RICCA",
+"full": "Federico Ricca",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Sporle",
+"s": "SPORLE",
+"full": "Adrián Sporle",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Morales",
+"s": "MORALES",
+"full": "Leonardo Morales",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Maldonado",
+"s": "MALDONADO",
+"full": "Alexis Maldonado",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Benítez",
+"s": "BENÍTEZ",
+"full": "Alcides Benítez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "Á. Ocampo",
+"s": "OCAMPO",
+"full": "Álvaro Ocampo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Falcón",
+"s": "FALCÓN",
+"full": "Agustín Falcón",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "Agustín Griguol",
+"s": "AGUSTÍN GRIGUOL",
+"full": "Agustín Griguol",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "J. Flandes",
+"s": "FLANDES",
+"full": "Joaquín Flandes",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "A. Sánchez",
+"s": "SÁNCHEZ",
+"full": "Adrián Sánchez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Vázquez",
+"s": "VÁZQUEZ",
+"full": "Franco Vázquez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Ortiz",
+"s": "ORTIZ",
+"full": "Marcos Ortiz",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "L. Zelarayán",
+"s": "ZELARAYÁN",
+"full": "Lucas Zelarayán",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Rigoni",
+"s": "RIGONI",
+"full": "Emiliano Rigoni",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Gonzalez Metilli",
+"s": "GONZALEZ METILLI",
+"full": "Francisco Gonzalez Metilli",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Longo",
+"s": "LONGO",
+"full": "Santiago Longo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Hernandes",
+"s": "HERNANDES",
+"full": "Ramiro Hernandes",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Gatti",
+"s": "GATTI",
+"full": "Santino Gatti",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Tulián",
+"s": "TULIÁN",
+"full": "Ramiro Tulián",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "T. Cortés",
+"s": "CORTÉS",
+"full": "Thiago Cortés",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "G. Martínez",
+"s": "MARTÍNEZ",
+"full": "Gastón David Martínez",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "L. Passerini",
+"s": "PASSERINI",
+"full": "Lucas Passerini",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "N. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Nicolás Fernández",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Velazquez",
+"s": "VELAZQUEZ",
+"full": "Juan Velazquez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "G. Zelarayán",
+"s": "ZELARAYÁN",
+"full": "Gonzalo Zelarayán",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Gutierrez",
+"s": "GUTIERREZ",
+"full": "Lautaro Gutierrez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "A. Melano",
+"s": "MELANO",
+"full": "Agustin Melano",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "L. Bonomo Garcia",
+"s": "BONOMO GARCIA",
+"full": "Luciano Agustin Bonomo Garcia",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "J. Nuñez",
+"s": "NUÑEZ",
+"full": "Julián David Nuñez",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"lanus": [
+{
+"n": "N. Losada",
+"s": "LOSADA",
+"full": "Nahuel Losada",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Petroli",
+"s": "PETROLI",
+"full": "Franco Petroli",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "E. Dieguiz",
+"s": "DIEGUIZ",
+"full": "Evaristo Dieguiz",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Díaz",
+"s": "DÍAZ",
+"full": "Martín Díaz",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.02
+},
+{
+"n": "T. Silva",
+"s": "SILVA",
+"full": "Tomás Silva",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.02
+},
+{
+"n": "G. Pérez",
+"s": "PÉREZ",
+"full": "Gonzalo Pérez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "C. Izquierdoz",
+"s": "IZQUIERDOZ",
+"full": "Carlos Izquierdoz",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Romero",
+"s": "ROMERO",
+"full": "Luciano Romero",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Canale",
+"s": "CANALE",
+"full": "José Canale",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. López",
+"s": "LÓPEZ",
+"full": "Tomás López",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "T. Guidara",
+"s": "GUIDARA",
+"full": "Tomás Guidara",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "N. Morgantini",
+"s": "MORGANTINI",
+"full": "Nicolás Morgantini",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Marcich",
+"s": "MARCICH",
+"full": "Sasha Marcich",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "R. de Jesus",
+"s": "DE JESUS",
+"full": "Ronaldo de Jesus",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "S. Leiva",
+"s": "LEIVA",
+"full": "Sebastián Leiva",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "Ó. Ontívero",
+"s": "ONTÍVERO",
+"full": "Óctavio Ontívero",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Sánchez",
+"s": "SÁNCHEZ",
+"full": "Facunda Sánchez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Ramírez",
+"s": "RAMÍREZ",
+"full": "Mateo Ramírez",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "E. Acosta",
+"s": "ACOSTA",
+"full": "Elian Acosta",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "E. Prieto",
+"s": "PRIETO",
+"full": "Elías Prieto",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "G. Aguirre",
+"s": "AGUIRRE",
+"full": "Gabriel Aguirre",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "J. Mujica",
+"s": "MUJICA",
+"full": "Juan Mujica",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "F. Peña",
+"s": "PEÑA",
+"full": "Felipe Peña",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Salvio",
+"s": "SALVIO",
+"full": "Eduardo Salvio",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Sepúlveda",
+"s": "SEPÚLVEDA",
+"full": "Matías Sepúlveda",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Carrera",
+"s": "CARRERA",
+"full": "Ramiro Carrera",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "R. Loaiza",
+"s": "LOAIZA",
+"full": "Raúl Loaiza",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Moreno",
+"s": "MORENO",
+"full": "Marcelino Moreno",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Cardozo",
+"s": "CARDOZO",
+"full": "Agustín Cardozo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Watson",
+"s": "WATSON",
+"full": "Franco Watson",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. López",
+"s": "LÓPEZ",
+"full": "Ian López",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "T. Laplace",
+"s": "LAPLACE",
+"full": "Thiago Laplace",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Medina",
+"s": "MEDINA",
+"full": "Agustín Medina",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "Ragnheidur Jónsdóttir",
+"s": "RAGNHEIDUR JÓNSDÓTTIR",
+"full": "Ragnheidur Jónsdóttir",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "T. Domínguez",
+"s": "DOMÍNGUEZ",
+"full": "Tiago Domínguez",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "A. Duarte",
+"s": "DUARTE",
+"full": "Alexis Duarte",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "A. Wlk",
+"s": "WLK",
+"full": "Allan Wlk",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Besozzi",
+"s": "BESOZZI",
+"full": "Lucas Besozzi",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "M. Peralta",
+"s": "PERALTA",
+"full": "Mateo Peralta",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "B. Acosta",
+"s": "ACOSTA",
+"full": "Benjamín Acosta",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "T. Balbuena",
+"s": "BALBUENA",
+"full": "Thiago Balbuena",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Chavero",
+"s": "CHAVERO",
+"full": "Jeremías Chavero",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "Y. Valois",
+"s": "VALOIS",
+"full": "Yoshan Valois",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Lobos",
+"s": "LOBOS",
+"full": "Gonzalo Lobos",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "D. Blanco",
+"s": "BLANCO",
+"full": "Dante Blanco",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+}
+],
+"banfield": [
+{
+"n": "D. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Diego Rodríguez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "J. Molina",
+"s": "MOLINA",
+"full": "Joaquín Molina",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "G. Santilli",
+"s": "SANTILLI",
+"full": "Gino Santilli",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "N. Paz",
+"s": "PAZ",
+"full": "Nehuén Paz",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Alfaro",
+"s": "ALFARO",
+"full": "Juan Alfaro",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Cano",
+"s": "CANO",
+"full": "Lautaro Cano",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "N. Meriano",
+"s": "MERIANO",
+"full": "Nicolás Meriano",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "R. Malanca",
+"s": "MALANCA",
+"full": "Renzo Malanca",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "L. Abraham",
+"s": "ABRAHAM",
+"full": "Luis Abraham",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Daniele",
+"s": "DANIELE",
+"full": "Santiago Daniele",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "B. Oviedo",
+"s": "OVIEDO",
+"full": "Brandon Oviedo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. López",
+"s": "LÓPEZ",
+"full": "Marcos López",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Mendizabal",
+"s": "MENDIZABAL",
+"full": "Mateo Mendizabal",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "J. Arteaga",
+"s": "ARTEAGA",
+"full": "Jhon Arteaga",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "F. Álvarez",
+"s": "ÁLVAREZ",
+"full": "Favio Álvarez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Moreno",
+"s": "MORENO",
+"full": "Neyder Moreno",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. López Garcia",
+"s": "LÓPEZ GARCIA",
+"full": "Santiago López Garcia",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. Pais",
+"s": "PAIS",
+"full": "Ignacio Pais",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "L. Villegas",
+"s": "VILLEGAS",
+"full": "Lautaro Villegas",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Adoryan",
+"s": "ADORYAN",
+"full": "Tomás Adoryan",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Palavecino",
+"s": "PALAVECINO",
+"full": "Lucas Palavecino",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Medina",
+"s": "MEDINA",
+"full": "Federico Medina",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Gómez",
+"s": "GÓMEZ",
+"full": "Lautaro Gómez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Esquivel",
+"s": "ESQUIVEL",
+"full": "Santiago Esquivel",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "I. Gutiérrez",
+"s": "GUTIÉRREZ",
+"full": "Isaías Bladimir Gutiérrez",
+"pos": "M",
+"wg": 0.6,
+"wa": 1.2
+},
+{
+"n": "D. Salazar",
+"s": "SALAZAR",
+"full": "David Salazar",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "A. Balboa",
+"s": "BALBOA",
+"full": "Adrián Balboa",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "F. Anselmo",
+"s": "ANSELMO",
+"full": "Federico Anselmo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Rodriguez",
+"s": "RODRIGUEZ",
+"full": "Thomas Rodriguez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "A. Machado",
+"s": "MACHADO",
+"full": "Alexander Machado",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Hernández",
+"s": "HERNÁNDEZ",
+"full": "Matías Hernández",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "L. Piñero",
+"s": "PIÑERO",
+"full": "Lisandro Piñero",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "V. González",
+"s": "GONZÁLEZ",
+"full": "Valentín González",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Acosta Bobadilla",
+"s": "ACOSTA BOBADILLA",
+"full": "Jeremiah Ezekiel Acosta Bobadilla",
+"pos": "F",
+"wg": 1.44,
+"wa": 0.72
+}
+],
+"gimnasia": [
+{
+"n": "N. Insfran",
+"s": "INSFRAN",
+"full": "Nelson Insfran",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "H. Castillo",
+"s": "CASTILLO",
+"full": "Harlen Castillo",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "J. Kadijevic",
+"s": "KADIJEVIC",
+"full": "Julián Kadijevic",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "P. Schroeder",
+"s": "SCHROEDER",
+"full": "Patricio Schroeder",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.03
+},
+{
+"n": "M. Cabrera",
+"s": "CABRERA",
+"full": "Máximo Cabrera",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "E. Martínez",
+"s": "MARTÍNEZ",
+"full": "Enzo Martínez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Conti",
+"s": "CONTI",
+"full": "Germán Conti",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "P. Silva Torrejón",
+"s": "SILVA TORREJÓN",
+"full": "Pedro Silva Torrejón",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Melluso",
+"s": "MELLUSO",
+"full": "Matías Melluso",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "R. Giampaoli",
+"s": "GIAMPAOLI",
+"full": "Renzo Giampaoli",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Errecalde",
+"s": "ERRECALDE",
+"full": "Gonzalo Errecalde",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "B. Barros Schelotto",
+"s": "BARROS SCHELOTTO",
+"full": "Bautista Barros Schelotto",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "J. Cortazzo",
+"s": "CORTAZZO",
+"full": "Juan Cortazzo",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Corbalan",
+"s": "CORBALAN",
+"full": "Fabricio Corbalan",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "A. Gelsomino",
+"s": "GELSOMINO",
+"full": "Alejo Gelsomino",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Ojeda",
+"s": "OJEDA",
+"full": "Mariano Ojeda",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "J. Langa",
+"s": "LANGA",
+"full": "Jeremías Ezequiel Langa",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "L. Lamella",
+"s": "LAMELLA",
+"full": "Lucas Lamella",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "I. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Ignacio Fernández",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Max",
+"s": "MAX",
+"full": "Augusto Max",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Villarreal",
+"s": "VILLARREAL",
+"full": "Santiago Villarreal",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "A. Martínez",
+"s": "MARTÍNEZ",
+"full": "Agustín Martínez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "L. Mamut",
+"s": "MAMUT",
+"full": "Leandro Mamut",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "I. Miramon",
+"s": "MIRAMON",
+"full": "Ignacio Miramon",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Seoane",
+"s": "SEOANE",
+"full": "Mateo Seoane",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Steimbach",
+"s": "STEIMBACH",
+"full": "Alexis Steimbach",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Perez",
+"s": "PEREZ",
+"full": "Juan Perez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Schelotto",
+"s": "SCHELOTTO",
+"full": "Nicolas Schelotto",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Merlo",
+"s": "MERLO",
+"full": "Jeremias Merlo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Di Biasi",
+"s": "DI BIASI",
+"full": "Facundo Di Biasi",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "P. Aguiar",
+"s": "AGUIAR",
+"full": "Pablo Aguiar",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Troncoso",
+"s": "TRONCOSO",
+"full": "Sergio Troncoso",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "M. Torres",
+"s": "TORRES",
+"full": "Marcelo Torres",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "L. Janson",
+"s": "JANSON",
+"full": "Lucas Janson",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Zalazar",
+"s": "ZALAZAR",
+"full": "Maximiliano Zalazar",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "M. Panaro",
+"s": "PANARO",
+"full": "Manuel Panaro",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "I. Mammini",
+"s": "MAMMINI",
+"full": "Ivo Mammini",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Colazo",
+"s": "COLAZO",
+"full": "Agustin Colazo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "F. Torres",
+"s": "TORRES",
+"full": "Franco Torres",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Auzmendi",
+"s": "AUZMENDI",
+"full": "Agustín Auzmendi",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+}
+],
+"argentinos": [
+{
+"n": "B. Cortés",
+"s": "CORTÉS",
+"full": "Brayan Cortés",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "G. Siri Payer",
+"s": "SIRI PAYER",
+"full": "Gonzalo Siri Payer",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "A. Mangiaut",
+"s": "MANGIAUT",
+"full": "Agustín Mangiaut",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "E. Godoy",
+"s": "GODOY",
+"full": "Erik Godoy",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Mendoza",
+"s": "MENDOZA",
+"full": "Mateo Mendoza",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Prieto",
+"s": "PRIETO",
+"full": "Sebastián Prieto",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Sánchez",
+"s": "SÁNCHEZ",
+"full": "Luciano Sánchez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "C. Bravo",
+"s": "BRAVO",
+"full": "Claudio Bravo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Álvarez",
+"s": "ÁLVAREZ",
+"full": "Francisco Álvarez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Paredes",
+"s": "PAREDES",
+"full": "Franco Paredes",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Nuñez",
+"s": "NUÑEZ",
+"full": "Alan Nuñez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "K. Coronel",
+"s": "CORONEL",
+"full": "Kevin Coronel",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Gómez",
+"s": "GÓMEZ",
+"full": "Thiago Gómez",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Carrizo",
+"s": "CARRIZO",
+"full": "Facundo Carrizo",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "S. Gianini",
+"s": "GIANINI",
+"full": "Santino Gianini",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "F. Mancuello",
+"s": "MANCUELLO",
+"full": "Federico Mancuello",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "F. Gutiérrez",
+"s": "GUTIÉRREZ",
+"full": "Facundo Gutiérrez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "H. Lopez",
+"s": "LOPEZ",
+"full": "Hernan Lopez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Oroz",
+"s": "OROZ",
+"full": "Nicolás Oroz",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Florentín",
+"s": "FLORENTÍN",
+"full": "Gabriel Florentín",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Infantino",
+"s": "INFANTINO",
+"full": "Gino Infantino",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "J. Gho",
+"s": "GHO",
+"full": "Joaquin Gho",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Viveros",
+"s": "VIVEROS",
+"full": "Emiliano Viveros",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Giménez",
+"s": "GIMÉNEZ",
+"full": "Matías Giménez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Molina",
+"s": "MOLINA",
+"full": "Tomás Molina",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Verón",
+"s": "VERÓN",
+"full": "Gastón Verón",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "R. Kida",
+"s": "KIDA",
+"full": "Ryoga Kida",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "D. Porcel",
+"s": "PORCEL",
+"full": "Diego Porcel",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Rey",
+"s": "REY",
+"full": "Benjamín Rey",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "F. Jainikoski",
+"s": "JAINIKOSKI",
+"full": "Facundo Jainikoski",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "G. Bouhier",
+"s": "BOUHIER",
+"full": "Gastón Bouhier",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "A. Alcaraz",
+"s": "ALCARAZ",
+"full": "Alan Alcaraz",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+}
+],
+"union": [
+{
+"n": "F. Gomes",
+"s": "GOMES",
+"full": "Federico Gomes",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Mansilla",
+"s": "MANSILLA",
+"full": "Matias Mansilla",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "L. Meuli",
+"s": "MEULI",
+"full": "Lucas Meuli",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "A. Chávez",
+"s": "CHÁVEZ",
+"full": "Agustín Chávez",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "B. Pittón",
+"s": "PITTÓN",
+"full": "Bruno Pittón",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Pintado",
+"s": "PINTADO",
+"full": "Juan Pintado",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Rubio",
+"s": "RUBIO",
+"full": "Tobías Rubio",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Ludueña",
+"s": "LUDUEÑA",
+"full": "Juan Ludueña",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Rocha",
+"s": "ROCHA",
+"full": "Matías Rocha",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Vargas",
+"s": "VARGAS",
+"full": "Lautaro Vargas",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. Aimar",
+"s": "AIMAR",
+"full": "Mateo Aimar",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "T. Fagioli",
+"s": "FAGIOLI",
+"full": "Tomás Fagioli",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "I. Isla",
+"s": "ISLA",
+"full": "Ignacio Isla",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "N. Garcia Fazzi",
+"s": "GARCIA FAZZI",
+"full": "Nazareno Garcia Fazzi",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "Lucas Santiago",
+"s": "LUCAS SANTIAGO",
+"full": "Lucas Santiago",
+"pos": "D",
+"wg": 0.19,
+"wa": 0.36
+},
+{
+"n": "A. Solari",
+"s": "SOLARI",
+"full": "Augusto Solari",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Menossi",
+"s": "MENOSSI",
+"full": "Lucas Menossi",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Fragapane",
+"s": "FRAGAPANE",
+"full": "Franco Fragapane",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "V. Malcorra",
+"s": "MALCORRA",
+"full": "Víctor Malcorra",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "B. Cuello",
+"s": "CUELLO",
+"full": "Braian Cuello",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Luna Diale",
+"s": "LUNA DIALE",
+"full": "Mauro Luna Diale",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "J. Palacios",
+"s": "PALACIOS",
+"full": "Julián Palacios",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Mosqueira",
+"s": "MOSQUEIRA",
+"full": "Joaquín Mosqueira",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Vera",
+"s": "VERA",
+"full": "Santino Vera",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "E. Giaccone",
+"s": "GIACCONE",
+"full": "Emilio Giaccone",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Grella",
+"s": "GRELLA",
+"full": "Santiago Grella",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Peresutti",
+"s": "PERESUTTI",
+"full": "Mateo Peresutti",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "L. Cacciabue",
+"s": "CACCIABUE",
+"full": "Lucas Cacciabue",
+"pos": "M",
+"wg": 0.6,
+"wa": 1.2
+},
+{
+"n": "M. Estigarribia",
+"s": "ESTIGARRIBIA",
+"full": "Marcelo Estigarribia",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "C. Tarragona",
+"s": "TARRAGONA",
+"full": "Cristian Tarragona",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "E. Ramírez",
+"s": "RAMÍREZ",
+"full": "Eric Ramírez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "R. Solbes",
+"s": "SOLBES",
+"full": "Ricardo Solbes",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "J. Vanetta",
+"s": "VANETTA",
+"full": "José Vanetta",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "M. Aguirre",
+"s": "AGUIRRE",
+"full": "Misael Aguirre",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "V. Cerrudo",
+"s": "CERRUDO",
+"full": "Valentín Jesús Cerrudo",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"platense": [
+{
+"n": "B. Bustos",
+"s": "BUSTOS",
+"full": "Brian Bustos",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "J. Cozzani",
+"s": "COZZANI",
+"full": "Juan Pablo Cozzani",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "N. Sumavil",
+"s": "SUMAVIL",
+"full": "Nicolás Sumavil",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "J. Giudice",
+"s": "GIUDICE",
+"full": "Joaquín Giudice",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "S. Cambiasso",
+"s": "CAMBIASSO",
+"full": "Santino Cambiasso",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.02
+},
+{
+"n": "I. Vázquez",
+"s": "VÁZQUEZ",
+"full": "Ignacio Vázquez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "V. Cuesta",
+"s": "CUESTA",
+"full": "Víctor Cuesta",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "G. Goñi",
+"s": "GOÑI",
+"full": "Gonzalo Goñi",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "A. Lagos",
+"s": "LAGOS",
+"full": "Agustín Lagos",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Saborido",
+"s": "SABORIDO",
+"full": "Juan Ignacio Saborido",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Silva",
+"s": "SILVA",
+"full": "Tomas Silva",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "S. Quirós",
+"s": "QUIRÓS",
+"full": "Santiago Quirós",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "E. Raggio",
+"s": "RAGGIO",
+"full": "Eugenio Raggio",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "M. Mendia",
+"s": "MENDIA",
+"full": "Mateo Mendia",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Gabriel López",
+"s": "GABRIEL LÓPEZ",
+"full": "Fabricio Gabriel López",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "C. Ingenthron",
+"s": "INGENTHRON",
+"full": "Celías Ingenthron",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "A. Maglione",
+"s": "MAGLIONE",
+"full": "Agustín Maglione",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "L. Testa",
+"s": "TESTA",
+"full": "Lucas Testa",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "T. Currado",
+"s": "CURRADO",
+"full": "Thiago Currado",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "T. Giménez Haase",
+"s": "GIMÉNEZ HAASE",
+"full": "Tomás Giménez Haase",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "A. Guzmán",
+"s": "GUZMÁN",
+"full": "Axel Joaquín Guzmán",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "I. Gomez",
+"s": "GOMEZ",
+"full": "Ivan Gomez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "L. Heredia",
+"s": "HEREDIA",
+"full": "Leonardo Heredia",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "P. Thomaz",
+"s": "THOMAZ",
+"full": "Pablo Thomaz",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Barrios",
+"s": "BARRIOS",
+"full": "Martín Barrios",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Funes",
+"s": "FUNES",
+"full": "Agustín Funes",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "F. Zapiola",
+"s": "ZAPIOLA",
+"full": "Franco Zapiola",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Amarfil",
+"s": "AMARFIL",
+"full": "Maximiliano Amarfil",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Minerva",
+"s": "MINERVA",
+"full": "Franco Minerva",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Dalmasso",
+"s": "DALMASSO",
+"full": "Santiago Dalmasso",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "F. Bussio",
+"s": "BUSSIO",
+"full": "Felipe Bussio",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Troya",
+"s": "TROYA",
+"full": "Demian Troya",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Bouhet",
+"s": "BOUHET",
+"full": "Santiago Agustin Bouhet",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "S. Rixner Osisnaldi",
+"s": "RIXNER OSISNALDI",
+"full": "Salvador Ramón Rixner Osisnaldi",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "N. López",
+"s": "LÓPEZ",
+"full": "Nico López",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Lotti",
+"s": "LOTTI",
+"full": "Augusto Lotti",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Mainero",
+"s": "MAINERO",
+"full": "Guido Mainero",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "B. Merlini",
+"s": "MERLINI",
+"full": "Bautista Merlini",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "G. Togni",
+"s": "TOGNI",
+"full": "Gastón Togni",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Gauto",
+"s": "GAUTO",
+"full": "Juan Gauto",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "G. Lencina",
+"s": "LENCINA",
+"full": "Gonzalo Lencina",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "B. Sepúlveda",
+"s": "SEPÚLVEDA",
+"full": "Bruno Sepúlveda",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "H. Bobadilla",
+"s": "BOBADILLA",
+"full": "Héctor Bobadilla",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "N. Retamar",
+"s": "RETAMAR",
+"full": "Nicolas Retamar",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "L. Giménez",
+"s": "GIMÉNEZ",
+"full": "Luciano Giménez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Tucker",
+"s": "TUCKER",
+"full": "Manuel Tucker",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Nasif",
+"s": "NASIF",
+"full": "Tomás Nasif",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "F. San Pedro",
+"s": "SAN PEDRO",
+"full": "Fausto San Pedro",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "A. Vera",
+"s": "VERA",
+"full": "Alejandro Daniel Vera",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "M. Ramírez",
+"s": "RAMÍREZ",
+"full": "Matías Ariel Ramírez",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"tigre": [
+{
+"n": "L. Morales",
+"s": "MORALES",
+"full": "Lautaro Morales",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "F. Zenobio",
+"s": "ZENOBIO",
+"full": "Felipe Zenobio",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "L. Fuster",
+"s": "FUSTER",
+"full": "Luka Fuster",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "M. Leguizamón",
+"s": "LEGUIZAMÓN",
+"full": "Máximo Leguizamón",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.03
+},
+{
+"n": "J. Villalba",
+"s": "VILLALBA",
+"full": "Juan Villalba",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "R. Arias",
+"s": "ARIAS",
+"full": "Ramón Arias",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "F. Álvarez",
+"s": "ÁLVAREZ",
+"full": "Federico Álvarez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "G. Soto",
+"s": "SOTO",
+"full": "Guillermo Soto",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "J. Laso",
+"s": "LASO",
+"full": "Joaquín Laso",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Barrionuevo",
+"s": "BARRIONUEVO",
+"full": "Alan Barrionuevo",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "G. Requena",
+"s": "REQUENA",
+"full": "Gonzalo Requena",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "T. Sanchez",
+"s": "SANCHEZ",
+"full": "Thiago Sanchez",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "V. Moreno",
+"s": "MORENO",
+"full": "Valentin Moreno",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "A. Marchese",
+"s": "MARCHESE",
+"full": "Angelo Marchese",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Minniti",
+"s": "MINNITI",
+"full": "Luciano Minniti",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "B. Feversani",
+"s": "FEVERSANI",
+"full": "Bautista Feversani",
+"pos": "D",
+"wg": 0.28,
+"wa": 0.52
+},
+{
+"n": "F. Córdoba",
+"s": "CÓRDOBA",
+"full": "Fabricio Córdoba",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "R. Saravia",
+"s": "SARAVIA",
+"full": "Román Lionel Saravia",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "A. González",
+"s": "GONZÁLEZ",
+"full": "Alex Emanuel González",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "L. Molas",
+"s": "MOLAS",
+"full": "Lucas Gabriel Molas",
+"pos": "D",
+"wg": 0.12,
+"wa": 0.22
+},
+{
+"n": "G. Martínez",
+"s": "MARTÍNEZ",
+"full": "Gonzalo Martínez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Rivas",
+"s": "RIVAS",
+"full": "Marco Rivas",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "H. Garay",
+"s": "GARAY",
+"full": "Hector Garay",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Medina",
+"s": "MEDINA",
+"full": "Sebastián Medina",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "B. Leyes",
+"s": "LEYES",
+"full": "Bruno Leyes",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Rivero",
+"s": "RIVERO",
+"full": "Simón Rivero",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Saralegui",
+"s": "SARALEGUI",
+"full": "Jabes Saralegui",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. González",
+"s": "GONZÁLEZ",
+"full": "Santiago González",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Dubersarsky",
+"s": "DUBERSARSKY",
+"full": "Nicolás Dubersarsky",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "T. Serrago",
+"s": "SERRAGO",
+"full": "Tiago Serrago",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "S. Lezcano",
+"s": "LEZCANO",
+"full": "Sebastián Lezcano",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "N. Afonso",
+"s": "AFONSO",
+"full": "Nicolás Afonso",
+"pos": "M",
+"wg": 0.88,
+"wa": 1.75
+},
+{
+"n": "L. Carracedo",
+"s": "CARRACEDO",
+"full": "Lucian Carracedo",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "R. Pesolilla",
+"s": "PESOLILLA",
+"full": "Román Pesolilla",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "G. Pérez",
+"s": "PÉREZ",
+"full": "Gastón Ignacio Pérez",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "A. Oviedo",
+"s": "OVIEDO",
+"full": "Alfio Oviedo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "M. Méndez",
+"s": "MÉNDEZ",
+"full": "Mauro Méndez",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "I. Russo",
+"s": "RUSSO",
+"full": "Ignacio Russo",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Domina",
+"s": "DOMINA",
+"full": "Jerónimo Domina",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "S. López",
+"s": "LÓPEZ",
+"full": "Santiago López",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "I. Subiabre",
+"s": "SUBIABRE",
+"full": "Ian Subiabre",
+"pos": "F",
+"wg": 3.36,
+"wa": 1.68
+},
+{
+"n": "M. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Manuel Fernández",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "I. Peluffo",
+"s": "PELUFFO",
+"full": "Ignacio Peluffo",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "B. Figueredo",
+"s": "FIGUEREDO",
+"full": "Benjamín Figueredo",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "B. Leszczuk",
+"s": "LESZCZUK",
+"full": "Brandon Leszczuk",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "S. Galesio",
+"s": "GALESIO",
+"full": "Santino Galesio",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "J. Andrusisen",
+"s": "ANDRUSISEN",
+"full": "Jordan Lautaro Andrusisen",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+],
+"defensa": [
+{
+"n": "L. Amade",
+"s": "AMADE",
+"full": "Lautaro Amade",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.05
+},
+{
+"n": "M. Borgogno",
+"s": "BORGOGNO",
+"full": "Matias Borgogno",
+"pos": "G",
+"wg": 0.0,
+"wa": 0.08
+},
+{
+"n": "D. Fernández",
+"s": "FERNÁNDEZ",
+"full": "Damián Fernández",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "F. Román",
+"s": "ROMÁN",
+"full": "Fernando Román",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "H. Martínez",
+"s": "MARTÍNEZ",
+"full": "Héctor Martínez",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "L. Souto",
+"s": "SOUTO",
+"full": "Lucas Souto",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "E. Lucero",
+"s": "LUCERO",
+"full": "Esteban Lucero",
+"pos": "D",
+"wg": 1.28,
+"wa": 2.4
+},
+{
+"n": "N. Roselli",
+"s": "ROSELLI",
+"full": "Nazareno Roselli",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "M. López",
+"s": "LÓPEZ",
+"full": "Mateo López",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "D. Domínguez",
+"s": "DOMÍNGUEZ",
+"full": "Demian Domínguez",
+"pos": "D",
+"wg": 0.8,
+"wa": 1.5
+},
+{
+"n": "V. Loza",
+"s": "LOZA",
+"full": "Valentín Loza",
+"pos": "D",
+"wg": 0.45,
+"wa": 0.84
+},
+{
+"n": "E. Burdin Márquez",
+"s": "BURDIN MÁRQUEZ",
+"full": "Ezequiel Burdin Márquez",
+"pos": "D",
+"wg": 0.19,
+"wa": 0.36
+},
+{
+"n": "J. López",
+"s": "LÓPEZ",
+"full": "Julián López",
+"pos": "F",
+"wg": 6.0,
+"wa": 3.0
+},
+{
+"n": "É. Banega",
+"s": "BANEGA",
+"full": "Éver Banega",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Barbona",
+"s": "BARBONA",
+"full": "David Barbona",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "C. Pérez",
+"s": "PÉREZ",
+"full": "César Pérez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "D. Blanco",
+"s": "BLANCO",
+"full": "Domingo Blanco",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Rodríguez",
+"s": "RODRÍGUEZ",
+"full": "Máximo Rodríguez",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "S. Sosa",
+"s": "SOSA",
+"full": "Santiago Sosa",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Molinas",
+"s": "MOLINAS",
+"full": "Aaron Molinas",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "A. Portillo",
+"s": "PORTILLO",
+"full": "Ayrton Portillo",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "N. Palavecino",
+"s": "PALAVECINO",
+"full": "Nicolás Palavecino",
+"pos": "M",
+"wg": 2.5,
+"wa": 5.0
+},
+{
+"n": "M. Porcel",
+"s": "PORCEL",
+"full": "Maximiliano Porcel",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "M. Aguiar",
+"s": "AGUIAR",
+"full": "Mateo Aguiar",
+"pos": "M",
+"wg": 1.4,
+"wa": 2.8
+},
+{
+"n": "M. Cabrera",
+"s": "CABRERA",
+"full": "Máximo Jonás Cabrera",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "T. Martínez",
+"s": "MARTÍNEZ",
+"full": "Thiago Lionel Martínez",
+"pos": "M",
+"wg": 0.38,
+"wa": 0.75
+},
+{
+"n": "L. Fernandez",
+"s": "FERNANDEZ",
+"full": "Leandro Miguel Fernandez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "F. Altamira",
+"s": "ALTAMIRA",
+"full": "Facundo Altamira",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "J. Gutiérrez",
+"s": "GUTIÉRREZ",
+"full": "Juan Gutiérrez",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Hausch",
+"s": "HAUSCH",
+"full": "Agustin Hausch",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Pérez",
+"s": "PÉREZ",
+"full": "Tomás Pérez",
+"pos": "M",
+"wg": 4.0,
+"wa": 8.0
+},
+{
+"n": "J. Lucco",
+"s": "LUCCO",
+"full": "Jeremías Lucco",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "T. Perrota",
+"s": "PERROTA",
+"full": "Tiziano Perrota",
+"pos": "F",
+"wg": 9.6,
+"wa": 4.8
+},
+{
+"n": "A. Coria",
+"s": "CORIA",
+"full": "Alan Coria",
+"pos": "F",
+"wg": 2.1,
+"wa": 1.05
+},
+{
+"n": "R. Gagliardi",
+"s": "GAGLIARDI",
+"full": "Ramiro Gagliardi",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+},
+{
+"n": "E. Cantero",
+"s": "CANTERO",
+"full": "Emiliano Cantero",
+"pos": "F",
+"wg": 0.9,
+"wa": 0.45
+}
+]
+}
