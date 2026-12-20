@@ -9,8 +9,15 @@ BASE = '/home/claude/liga'; OUT = os.environ.get('SITE_OUT', '/home/claude/site'
 st = json.load(open(f'{BASE}/state.json'))
 reels = json.load(open(f'{BASE}/reels.json')) if os.path.exists(f'{BASE}/reels.json') else {}
 prode = json.load(open(f'{BASE}/prode_ranking.json')) if os.path.exists(f'{BASE}/prode_ranking.json') else []
-res = st['results']; fix = st['fixture']; jdf = st.get('jdf', {})
+fix = st['fixture']; pub = st.get('published', {}); parts = st.get('reel_parts', {})
+def _visible(m):
+    n = str(m['fecha']); k = int(pub.get(n, 0)); idx = fix[m['fecha'] - 1].index([m['a'], m['b']]) if [m['a'], m['b']] in fix[m['fecha'] - 1] else -1
+    return any(idx in p for p in parts.get(n, [])[:k])
+res = [m for m in st['results'] if _visible(m)]
+complete = {n for n in pub if parts.get(n) and int(pub[n]) >= len(parts[n])}
+jdf = {n: v for n, v in st.get('jdf', {}).items() if n in complete}
 played = sorted({r['fecha'] for r in res}); last = max(played) if played else 0
+next_prode = max([int(n) for n in pub if int(pub[n]) > 0], default=0)  # fecha en juego o última empezada
 E = html.escape
 NAME = 'Superliga Pelotita'; HANDLE = '@superligapelotita'
 
@@ -121,15 +128,25 @@ for i, r in enumerate(tab):
              f'<td class="hide-s">{r["g"]}</td><td class="hide-s">{r["e"]}</td><td class="hide-s">{r["p"]}</td><td>{dg:+d}</td>'
              f'<td class="form hide-s">{form}</td><td class="pts">{r["pts"]}</td></tr>')
 leader = tab[0]
+inprog = last and str(last) not in complete
+estado = 'Antes de arrancar la liga' if not last else (f'Fecha {last} en juego' if inprog else f'Después de la fecha {last} de {len(fix)}')
 j = jdf.get(str(last))
-body = f"""<h1>Tabla de posiciones</h1><div class="sub">Después de la fecha {last} de {len(fix)} · Los 8 primeros (en dorado) juegan la Copa. El campeón de la liga juega la Superfinal contra el campeón de la Copa.</div>
+body = f"""<h1>Tabla de posiciones</h1><div class="sub">{estado} · Los 8 primeros (en dorado) juegan la Copa. El campeón de la liga juega la Superfinal contra el campeón de la Copa.</div>
 <div class="card scroll"><table><tr><th>#</th><th style="text-align:left">Equipo</th><th>PJ</th><th class="hide-s">G</th><th class="hide-s">E</th><th class="hide-s">P</th><th>DG</th><th class="hide-s">Últimos</th><th>PTS</th></tr>{rows}</table></div>"""
 sc = leaders('n')
 if sc:
     body += f'<h2>Goleador</h2><div class="card hero">{badge(sc[0][1], 44)}<div><div class="big">{E(sc[0][0])}</div><div class="muted">{E(TEAMS[sc[0][1]]["name"])} · {sc[0][2]} goles</div></div></div>'
 if j:
     body += f'<h2>Jugador de la fecha {last}</h2><div class="card hero">{badge(j["team"], 44)}<div><div class="big">{E(j["n"])}</div><div class="muted">{E(TEAMS[j["team"]]["name"])} · {j["g"]} gol(es), {j["a"]} asistencia(s) · {E(j["score"])}</div></div></div>'
-body += '<h2>Última fecha</h2><div class="card">' + ''.join(match_row(m) for m in res if m['fecha'] == last) + '</div>'
+if last:
+    body += f'<h2>{"Fecha " + str(last) + " (en juego)" if inprog else "Última fecha"}</h2><div class="card">' + ''.join(match_row(m) for m in res if m['fecha'] == last) + '</div>'
+nf_show = last if inprog else last + 1
+if nf_show <= len(fix):
+    shown = {(m['a'], m['b']) for m in res}
+    pend = [(a, b) for a, b in fix[nf_show - 1] if (a, b) not in shown]
+    if pend:
+        body += f'<h2>{"Faltan jugarse" if inprog else "Próxima: fecha " + str(nf_show)}</h2><div class="card">' + ''.join(
+            f'<div class="match"><span class="tm">{badge(a)}<span>{E(TEAMS[a]["name"])}</span></span><span class="score">vs</span><span class="tm r"><span>{E(TEAMS[b]["name"])}</span>{badge(b)}</span></div>' for a, b in pend) + '</div>'
 body += '<p><a class="btn" href="prode.html">Jugá el prode de la próxima fecha →</a></p>'
 page('index.html', 'Tabla', 'tabla', body)
 
@@ -141,7 +158,7 @@ for n in sorted(played, reverse=True):
     jj = jdf.get(str(n))
     jtxt = f'<div class="muted" style="margin:6px 0">⭐ Jugador de la fecha: <b>{E(jj["n"])}</b> ({E(TEAMS[jj["team"]]["name"])})</div>' if jj else ''
     body += f'<h2>Fecha {n}</h2>{jtxt}<div class="card">' + ''.join(match_row(m) for m in res if m['fecha'] == n) + f'</div><div>{vids}</div>'
-if last < len(fix):
+if last < len(fix) and not (last and str(last) not in complete):
     body += f'<h2>Próxima: fecha {last + 1}</h2><div class="card">' + ''.join(
         f'<div class="match"><span class="tm">{badge(a)}<span>{E(TEAMS[a]["name"])}</span></span><span class="score">vs</span><span class="tm r"><span>{E(TEAMS[b]["name"])}</span>{badge(b)}</span></div>'
         for a, b in fix[last]) + '</div>'
@@ -193,7 +210,7 @@ if last < len(fix):
         f'<div class="match"><span class="tm">{badge(a)}<span>{E(TEAMS[a]["name"])}</span></span><span class="score">¿ - ?</span>'
         f'<span class="tm r"><span>{E(TEAMS[b]["name"])}</span>{badge(b)}</span></div>' for a, b in fix[last])
     body += (f'<h2>Fecha {nf}: ¿cómo salen?</h2><div class="card">{rows_p}</div>'
-             f'<div class="card"><b>Cómo jugar:</b> comentá tus 10 resultados en el último reel de la fecha {last} en '
+             f'<div class="card"><b>Cómo jugar:</b> comentá tus 10 resultados en nuestro último reel en '
              f'<a href="https://instagram.com/superligapelotita" target="_blank">Instagram</a> o '
              f'<a href="https://tiktok.com/@superligapelotita" target="_blank">TikTok</a>, en orden, por ejemplo: <i>2-1, 0-0, 1-3…</i>. '
              f'Vale el último comentario antes de que salga la fecha {nf}.</div>')

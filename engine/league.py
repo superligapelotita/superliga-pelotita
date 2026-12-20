@@ -113,6 +113,8 @@ for k in range(1, 5):
     if best: break
 reels = [[segs[i] for i in g] for g in best[1]]
 nre = len(reels); outs = []
+st['reel_parts'] = st.get('reel_parts', {}); st['reel_parts'][str(N)] = [[int(os.path.basename(x[0])[1:3]) for x in rl] for rl in reels]
+json.dump(st, open(ST, 'w'), indent=1)
 for ri, rl in enumerate(reels):
     files = [s[0] for s in rl] + ([f'{d}/ending.mp4'] if ri == nre - 1 else [])
     if ri < nre - 1:
