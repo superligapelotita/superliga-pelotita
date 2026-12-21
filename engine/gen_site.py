@@ -115,7 +115,10 @@ def match_row(m, up=''):
 
 
 if os.path.exists(OUT): shutil.rmtree(OUT)
-os.makedirs(OUT)
+# archivos fijos (logo, banner, .nojekyll): viven en site_static/ y se copian tal cual
+STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site_static')
+if os.path.isdir(STATIC): shutil.copytree(STATIC, OUT)
+else: os.makedirs(OUT)
 open(f'{OUT}/style.css', 'w').write(CSS)
 tab = standings(res)
 

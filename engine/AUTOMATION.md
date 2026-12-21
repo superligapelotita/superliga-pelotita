@@ -13,7 +13,7 @@ El repositorio es público: nunca guardar ahí videos (.mp4) ni links a videos. 
 ## Tarea diaria: actualizar la página
 1. Leer `/home/claude/liga/schedule.json`. Para cada post con published=false cuya fecha/hora ya pasó, consultar Metricool (getScheduledPosts del brand 9097940, con un rango que incluya esa fecha y extendedRange). Si el post ya no figura como programado o figura publicado, marcarlo published=true. Si sigue como borrador sin aprobar, dejarlo como está.
 2. Recalcular `state.json["published"]`: para cada fecha, cantidad de partes consecutivas publicadas desde la parte 1.
-3. `cd /home/claude && SITE_OUT=/home/claude/superliga-pelotita/docs python3 gen_site.py`, conservar `docs/.nojekyll`, copiar `liga/state.json` y `liga/schedule.json` a `engine/liga/`, commit y push a main. Si no cambió nada, no commitear.
+3. `cd /home/claude && SITE_OUT=/home/claude/superliga-pelotita/docs python3 gen_site.py` (copia solo los archivos fijos de `engine/site_static/`: logo, banner, `.nojekyll`; si hay que cambiar el logo, se reemplaza ahí), copiar `liga/state.json` y `liga/schedule.json` a `engine/liga/`, commit y push a main. Si no cambió nada, no commitear.
 
 ## Tarea semanal (domingo): preparar la semana siguiente
 1. Ver la última fecha jugada en `state.json` (máxima `fecha` en results) y la última fecha/hora en `schedule.json`.
