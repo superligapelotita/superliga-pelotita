@@ -2,3 +2,8 @@
 *.tmp.*
 .netlify
 __pycache__/
+# anti-spoilers: motor y estado solo cifrados en privado.enc
+/engine/*.py
+/engine/liga/
+/liga/
+*.json.bak
