@@ -28,8 +28,8 @@ Volver a cifrar solo si cambió algo (cada cifrado genera un archivo distinto y 
 2. Jugar fechas nuevas en orden (`cd /home/claude && python3 league.py fecha N`) hasta tener reels para cubrir 7 días, uno por día a las 19:30, empezando el día siguiente al último programado. No pasar de la fecha 19: después viene la Copa, y hay que avisarle al usuario en vez de inventarla.
 3. Subir cada reel nuevo a Higgsfield (media_upload tipo video, PUT con curl, media_confirm) y usar su URL de lectura solo para crear el post en Metricool. No guardarla en el repo.
 4. Crear en Metricool un borrador por reel (createScheduledPost con draft=true y autoPublish=true), con el mismo formato de texto que los anteriores:
-   - gancho "⚽ Fecha N · Parte k/K"
-   - lista de partidos de esa parte, sin resultados
+   - gancho "⚽ Fecha N · Parte k/K"; si la parte arranca con Boca o River, agregar "· Juega BOCA" / "· Juega RIVER" (y lo mismo al final del título de TikTok/YouTube)
+   - lista de partidos de esa parte, sin resultados, en el orden en que aparecen en el video (el de `reel_parts[N][k-1]`: el motor pone a Boca y a River abriendo reels distintos, alternando cuál va primero según la fecha)
    - cierre: si es la última parte, "🏆 Al final: tabla, goleadores, jugador de la fecha y el PRODE de la fecha N+1" y la invitación a comentar los 10 resultados; si no, "👀 Sigue en la parte k+1"
    - "📊 Tabla y prode: link en la bio"
    - hashtags `#futbolargentino #ligaprofesional #futbol #boca #river #racing #independiente #sanlorenzo #simulacion #superligapelotita`
