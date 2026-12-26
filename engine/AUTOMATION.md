@@ -44,3 +44,6 @@ Si no dice `LIGA OK`: no programar ni publicar la página, no "arreglar" resulta
 6. Avisarle al usuario qué reels quedaron programados, con día y contenido, y que puede frenar cualquiera diciendo que no.
 
 Aprobación (decidido por el usuario el 25/12/2026): la tanda semanal se considera aprobada salvo que diga que no, siempre que el control de lógica dé LIGA OK. Si un reel no pasa el control, dejarlo con draft=true y avisar.
+
+## Copa de los 8 (cruces decididos por el usuario el 25/12/2026)
+Al terminar la fecha 19: 1° vs 8°, 2° vs 7°, 3° vs 6° y 4° vs 5° según la tabla final, a partido único. Falta definir con el usuario qué pasa si un partido termina empatado, y programar el motor de la Copa: no inventarlo.
